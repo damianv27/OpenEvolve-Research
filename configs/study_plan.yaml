@@ -1,0 +1,27 @@
+# Study plan read by scripts/run_study.py.
+# Set status to frozen and commit before the first main run, then leave it alone.
+
+# status: draft
+status: frozen
+
+# Paths are relative to the OpenEvolve checkout.
+task:
+  name: function_minimization
+  initial_program: examples/function_minimization/initial_program.py
+  evaluator: examples/function_minimization/evaluator.py
+
+openevolve_commit: 3ea5d19
+
+# Attempts per run, including invalid ones.
+budget: 100
+
+conditions:
+  one_island:
+    config: one_island.yaml
+    num_islands: 1
+  five_islands:
+    config: five_islands.yaml
+    num_islands: 5
+
+# The pilots used seed 42, so it is not reused here.
+main_seeds: [1, 2, 3, 4, 5]

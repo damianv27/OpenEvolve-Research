@@ -1,0 +1,11 @@
+condition,seed,programs,unique_programs,code_diversity,max_generation,programs_near_max,score_spread,within_island_diversity,between_island_diversity
+one_island,1,50,18,0.1277,10,42,0.2727,,
+one_island,2,50,21,0.0469,10,49,0.0659,,
+one_island,3,50,19,0.0272,10,14,0.2561,,
+one_island,4,50,19,0.09,6,45,0.2051,,
+one_island,5,50,18,0.0845,9,45,0.2263,,
+five_islands,1,50,26,0.1575,7,24,0.339,0.1474,0.1635
+five_islands,2,50,22,0.1373,8,46,0.0545,0.1318,0.1466
+five_islands,3,50,22,0.1316,7,30,0.3704,0.12,0.1301
+five_islands,4,50,29,0.1515,9,36,0.3016,0.1256,0.1504
+five_islands,5,50,21,0.113,7,28,0.204,0.0938,0.113

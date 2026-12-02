@@ -1,0 +1,1729 @@
+{
+  "run_dir": "results\\main\\one_island_seed2",
+  "condition": "one_island",
+  "phase": "main",
+  "num_islands": 1,
+  "seed": 2,
+  "budget_requested": 100,
+  "attempts_logged": 100,
+  "budget_met_exactly": true,
+  "missing_iterations": [],
+  "valid_candidates": 100,
+  "invalid_no_program": 0,
+  "invalid_evaluation": 0,
+  "invalid_fraction": 0.0,
+  "initial_program_score": 1.0266,
+  "best_valid_score_generated": 1.4981,
+  "best_valid_iteration": 57,
+  "best_valid_score_incl_initial": 1.4981,
+  "tokens_total": 633398,
+  "tokens_prompt": 488929,
+  "tokens_completion": 144469,
+  "attempts_without_token_usage": 0,
+  "logged_total_tokens": 633398,
+  "elapsed_s_log": 13501.0,
+  "wall_time_s_manifest": 13502.75,
+  "rejected_programs": 0,
+  "log": "results\\main\\one_island_seed2\\logs\\openevolve_20261127_182052.log",
+  "trace_programs": 100,
+  "trace_failures": 0,
+  "trace_matches_log": true,
+  "attempts": [
+    {
+      "iteration": 1,
+      "outcome": "program",
+      "program_id": "c0930748-1416-4489-8b51-576e8523682a",
+      "parent_id": "671a452b-88c9-4899-ab2f-ab88e29023a7",
+      "seconds": 155.41,
+      "tokens": 3856,
+      "prompt_tokens": 1619,
+      "completion_tokens": 2237,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9937,
+        "combined_score": 1.4969,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 2,
+      "outcome": "program",
+      "program_id": "8e724e76-a95b-4568-ac1e-14f6455d14df",
+      "parent_id": "671a452b-88c9-4899-ab2f-ab88e29023a7",
+      "seconds": 341.08,
+      "tokens": 6006,
+      "prompt_tokens": 1619,
+      "completion_tokens": 4387,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9429,
+        "distance_score": 0.7901,
+        "combined_score": 1.2344
+      }
+    },
+    {
+      "iteration": 3,
+      "outcome": "program",
+      "program_id": "1eafb438-ea06-4759-b000-b7577874e89f",
+      "parent_id": "c0930748-1416-4489-8b51-576e8523682a",
+      "seconds": 117.43,
+      "tokens": 4290,
+      "prompt_tokens": 2772,
+      "completion_tokens": 1518,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9995,
+        "distance_score": 0.9881,
+        "combined_score": 1.4943,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 4,
+      "outcome": "program",
+      "program_id": "be834bfb-2a09-4330-a74b-58c53f45ff81",
+      "parent_id": "8e724e76-a95b-4568-ac1e-14f6455d14df",
+      "seconds": 67.09,
+      "tokens": 4359,
+      "prompt_tokens": 3544,
+      "completion_tokens": 815,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9799,
+        "distance_score": 0.8938,
+        "combined_score": 1.4372,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 5,
+      "outcome": "program",
+      "program_id": "71ff244d-f429-49af-9181-f0cecb7e4160",
+      "parent_id": "1eafb438-ea06-4759-b000-b7577874e89f",
+      "seconds": 144.31,
+      "tokens": 5929,
+      "prompt_tokens": 4318,
+      "completion_tokens": 1611,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9997,
+        "distance_score": 0.9961,
+        "combined_score": 1.498,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 6,
+      "outcome": "program",
+      "program_id": "8cfd4f22-77eb-45e7-b60c-1445835249e3",
+      "parent_id": "c0930748-1416-4489-8b51-576e8523682a",
+      "seconds": 132.05,
+      "tokens": 5625,
+      "prompt_tokens": 4093,
+      "completion_tokens": 1532,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.993,
+        "combined_score": 1.4965,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 7,
+      "outcome": "program",
+      "program_id": "f16cd525-ee83-455f-8ab1-44cb5a19da23",
+      "parent_id": "1eafb438-ea06-4759-b000-b7577874e89f",
+      "seconds": 148.12,
+      "tokens": 6288,
+      "prompt_tokens": 4697,
+      "completion_tokens": 1591,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9995,
+        "distance_score": 0.9864,
+        "combined_score": 1.4935,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 8,
+      "outcome": "program",
+      "program_id": "caa8dad4-5fbd-456a-ad84-d1ed4fb6a69d",
+      "parent_id": "8cfd4f22-77eb-45e7-b60c-1445835249e3",
+      "seconds": 177.6,
+      "tokens": 6590,
+      "prompt_tokens": 4703,
+      "completion_tokens": 1887,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9899,
+        "distance_score": 0.7128,
+        "combined_score": 1.3632,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 9,
+      "outcome": "program",
+      "program_id": "13812a2f-04df-4007-a805-93095a3ecb36",
+      "parent_id": "be834bfb-2a09-4330-a74b-58c53f45ff81",
+      "seconds": 137.97,
+      "tokens": 6348,
+      "prompt_tokens": 4835,
+      "completion_tokens": 1513,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9939,
+        "combined_score": 1.497,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 10,
+      "outcome": "program",
+      "program_id": "7549129f-2fe9-4444-99fa-e811718c5996",
+      "parent_id": "caa8dad4-5fbd-456a-ad84-d1ed4fb6a69d",
+      "seconds": 149.22,
+      "tokens": 6502,
+      "prompt_tokens": 4876,
+      "completion_tokens": 1626,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9942,
+        "combined_score": 1.4971,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 11,
+      "outcome": "program",
+      "program_id": "7fe7d2ff-f21b-4b84-8762-d44d89f87d4e",
+      "parent_id": "13812a2f-04df-4007-a805-93095a3ecb36",
+      "seconds": 207.33,
+      "tokens": 7493,
+      "prompt_tokens": 5429,
+      "completion_tokens": 2064,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9936,
+        "combined_score": 1.4969,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 12,
+      "outcome": "program",
+      "program_id": "ac1281de-4b91-44fb-808c-b22ab0ed5791",
+      "parent_id": "caa8dad4-5fbd-456a-ad84-d1ed4fb6a69d",
+      "seconds": 145.43,
+      "tokens": 6281,
+      "prompt_tokens": 4664,
+      "completion_tokens": 1617,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.993,
+        "combined_score": 1.4966,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 13,
+      "outcome": "program",
+      "program_id": "2b259b8f-c115-45ef-a14d-7d5b281a7f5d",
+      "parent_id": "caa8dad4-5fbd-456a-ad84-d1ed4fb6a69d",
+      "seconds": 106.53,
+      "tokens": 5870,
+      "prompt_tokens": 4636,
+      "completion_tokens": 1234,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9917,
+        "combined_score": 1.496,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 14,
+      "outcome": "program",
+      "program_id": "67340473-a69f-4a3b-aff2-a61095e309c5",
+      "parent_id": "71ff244d-f429-49af-9181-f0cecb7e4160",
+      "seconds": 116.84,
+      "tokens": 5950,
+      "prompt_tokens": 4630,
+      "completion_tokens": 1320,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9942,
+        "combined_score": 1.4971,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 15,
+      "outcome": "program",
+      "program_id": "3808fe6f-ecb3-49fd-86f8-2885028f98f3",
+      "parent_id": "2b259b8f-c115-45ef-a14d-7d5b281a7f5d",
+      "seconds": 68.72,
+      "tokens": 5404,
+      "prompt_tokens": 4636,
+      "completion_tokens": 768,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9935,
+        "combined_score": 1.4968,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 16,
+      "outcome": "program",
+      "program_id": "512c5951-daa8-48d7-9980-586775bd3a10",
+      "parent_id": "f16cd525-ee83-455f-8ab1-44cb5a19da23",
+      "seconds": 133.94,
+      "tokens": 6175,
+      "prompt_tokens": 4670,
+      "completion_tokens": 1505,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9899,
+        "distance_score": 0.7104,
+        "combined_score": 1.3621,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 17,
+      "outcome": "program",
+      "program_id": "1b02db0a-631a-46da-8a40-94e61c361844",
+      "parent_id": "2b259b8f-c115-45ef-a14d-7d5b281a7f5d",
+      "seconds": 128.17,
+      "tokens": 6114,
+      "prompt_tokens": 4670,
+      "completion_tokens": 1444,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9935,
+        "combined_score": 1.4968,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 18,
+      "outcome": "program",
+      "program_id": "864b5701-5e9e-4043-a101-486501cd34ba",
+      "parent_id": "3808fe6f-ecb3-49fd-86f8-2885028f98f3",
+      "seconds": 106.74,
+      "tokens": 6389,
+      "prompt_tokens": 5268,
+      "completion_tokens": 1121,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9913,
+        "combined_score": 1.4958,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 19,
+      "outcome": "program",
+      "program_id": "c166e329-65ab-4f04-9e02-fade788a803e",
+      "parent_id": "c0930748-1416-4489-8b51-576e8523682a",
+      "seconds": 184.13,
+      "tokens": 7147,
+      "prompt_tokens": 5268,
+      "completion_tokens": 1879,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9925,
+        "combined_score": 1.4963,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 20,
+      "outcome": "program",
+      "program_id": "b0e95681-6ebf-4349-87c2-90b545e15d8e",
+      "parent_id": "caa8dad4-5fbd-456a-ad84-d1ed4fb6a69d",
+      "seconds": 165.55,
+      "tokens": 6971,
+      "prompt_tokens": 5269,
+      "completion_tokens": 1702,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9929,
+        "combined_score": 1.4965,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 21,
+      "outcome": "program",
+      "program_id": "89b7c761-749d-4223-a0f5-4dfe41e9a19f",
+      "parent_id": "7fe7d2ff-f21b-4b84-8762-d44d89f87d4e",
+      "seconds": 95.0,
+      "tokens": 6250,
+      "prompt_tokens": 5240,
+      "completion_tokens": 1010,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9995,
+        "distance_score": 0.9881,
+        "combined_score": 1.4943,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 22,
+      "outcome": "program",
+      "program_id": "80f76dc0-364d-43d1-8e4d-fbcac362fa20",
+      "parent_id": "13812a2f-04df-4007-a805-93095a3ecb36",
+      "seconds": 139.14,
+      "tokens": 6684,
+      "prompt_tokens": 5232,
+      "completion_tokens": 1452,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9997,
+        "distance_score": 0.9943,
+        "combined_score": 1.4972,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 23,
+      "outcome": "program",
+      "program_id": "4a0b3cf2-c54f-44f3-87d8-f884f5a05d09",
+      "parent_id": "c166e329-65ab-4f04-9e02-fade788a803e",
+      "seconds": 106.28,
+      "tokens": 6374,
+      "prompt_tokens": 5243,
+      "completion_tokens": 1131,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9926,
+        "combined_score": 1.4964,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 24,
+      "outcome": "program",
+      "program_id": "add1025c-46c8-4056-a83c-4811e5d79559",
+      "parent_id": "ac1281de-4b91-44fb-808c-b22ab0ed5791",
+      "seconds": 204.01,
+      "tokens": 7318,
+      "prompt_tokens": 5269,
+      "completion_tokens": 2049,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9899,
+        "distance_score": 0.7114,
+        "combined_score": 1.3626,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 25,
+      "outcome": "program",
+      "program_id": "3c853513-c4fd-43be-87fc-d13ade55b327",
+      "parent_id": "c166e329-65ab-4f04-9e02-fade788a803e",
+      "seconds": 116.79,
+      "tokens": 6443,
+      "prompt_tokens": 5242,
+      "completion_tokens": 1201,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9995,
+        "distance_score": 0.9895,
+        "combined_score": 1.4949,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 26,
+      "outcome": "program",
+      "program_id": "328d4ce3-b890-4737-8ef1-8bc0b934b3c6",
+      "parent_id": "ac1281de-4b91-44fb-808c-b22ab0ed5791",
+      "seconds": 135.57,
+      "tokens": 6206,
+      "prompt_tokens": 4671,
+      "completion_tokens": 1535,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9921,
+        "combined_score": 1.4961,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 27,
+      "outcome": "program",
+      "program_id": "21fbc2a2-2e05-4e9f-a2bf-6ad336550991",
+      "parent_id": "864b5701-5e9e-4043-a101-486501cd34ba",
+      "seconds": 175.04,
+      "tokens": 6569,
+      "prompt_tokens": 4672,
+      "completion_tokens": 1897,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9934,
+        "combined_score": 1.4968,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 28,
+      "outcome": "program",
+      "program_id": "52822101-d28d-45a6-aea7-05d4e5ac9909",
+      "parent_id": "71ff244d-f429-49af-9181-f0cecb7e4160",
+      "seconds": 154.41,
+      "tokens": 6842,
+      "prompt_tokens": 5267,
+      "completion_tokens": 1575,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9945,
+        "combined_score": 1.4973,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 29,
+      "outcome": "program",
+      "program_id": "ae064826-34ae-4fae-9b8d-0d261d208a92",
+      "parent_id": "b0e95681-6ebf-4349-87c2-90b545e15d8e",
+      "seconds": 121.46,
+      "tokens": 6023,
+      "prompt_tokens": 4672,
+      "completion_tokens": 1351,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9899,
+        "distance_score": 0.7113,
+        "combined_score": 1.3625,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 30,
+      "outcome": "program",
+      "program_id": "9d57e9c5-c310-488c-ac38-4d1ffec74354",
+      "parent_id": "3808fe6f-ecb3-49fd-86f8-2885028f98f3",
+      "seconds": 310.58,
+      "tokens": 8305,
+      "prompt_tokens": 5265,
+      "completion_tokens": 3040,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9103,
+        "distance_score": 0.2003,
+        "combined_score": 0.501
+      }
+    },
+    {
+      "iteration": 31,
+      "outcome": "program",
+      "program_id": "ef51ff9e-4cbe-4179-8228-68417b9a6f90",
+      "parent_id": "3c853513-c4fd-43be-87fc-d13ade55b327",
+      "seconds": 44.47,
+      "tokens": 5706,
+      "prompt_tokens": 5268,
+      "completion_tokens": 438,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9899,
+        "distance_score": 0.7128,
+        "combined_score": 1.3632,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 32,
+      "outcome": "program",
+      "program_id": "3fae1c83-aa98-402b-8df6-4396fc97ecb3",
+      "parent_id": "ac1281de-4b91-44fb-808c-b22ab0ed5791",
+      "seconds": 176.27,
+      "tokens": 7046,
+      "prompt_tokens": 5264,
+      "completion_tokens": 1782,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9933,
+        "combined_score": 1.4967,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 33,
+      "outcome": "program",
+      "program_id": "10720fb1-cd29-4429-9332-0e7c4407639a",
+      "parent_id": "89b7c761-749d-4223-a0f5-4dfe41e9a19f",
+      "seconds": 39.29,
+      "tokens": 5630,
+      "prompt_tokens": 5239,
+      "completion_tokens": 391,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9997,
+        "distance_score": 0.995,
+        "combined_score": 1.4975,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 34,
+      "outcome": "program",
+      "program_id": "efbcc76a-a075-48da-afd7-d9015878b7cc",
+      "parent_id": "67340473-a69f-4a3b-aff2-a61095e309c5",
+      "seconds": 79.01,
+      "tokens": 6089,
+      "prompt_tokens": 5265,
+      "completion_tokens": 824,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9916,
+        "combined_score": 1.4959,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 35,
+      "outcome": "program",
+      "program_id": "da48be45-1215-4a46-b42b-aa9a0fe7dcc8",
+      "parent_id": "10720fb1-cd29-4429-9332-0e7c4407639a",
+      "seconds": 166.87,
+      "tokens": 6907,
+      "prompt_tokens": 5209,
+      "completion_tokens": 1698,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9938,
+        "combined_score": 1.497,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 36,
+      "outcome": "program",
+      "program_id": "d6bf6578-4d21-48c1-ab8b-215648506546",
+      "parent_id": "328d4ce3-b890-4737-8ef1-8bc0b934b3c6",
+      "seconds": 93.92,
+      "tokens": 5682,
+      "prompt_tokens": 4642,
+      "completion_tokens": 1040,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9899,
+        "distance_score": 0.7108,
+        "combined_score": 1.3623,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 37,
+      "outcome": "program",
+      "program_id": "84a640e9-871e-48ef-9c03-65c03f4fbb06",
+      "parent_id": "c0930748-1416-4489-8b51-576e8523682a",
+      "seconds": 107.12,
+      "tokens": 6352,
+      "prompt_tokens": 5239,
+      "completion_tokens": 1113,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9997,
+        "distance_score": 0.996,
+        "combined_score": 1.498,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 38,
+      "outcome": "program",
+      "program_id": "6369368e-f202-426b-972f-63f483c08d10",
+      "parent_id": "caa8dad4-5fbd-456a-ad84-d1ed4fb6a69d",
+      "seconds": 151.12,
+      "tokens": 6774,
+      "prompt_tokens": 5239,
+      "completion_tokens": 1535,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9102,
+        "distance_score": 0.2003,
+        "combined_score": 0.501
+      }
+    },
+    {
+      "iteration": 39,
+      "outcome": "program",
+      "program_id": "df9542ec-5188-4863-bf27-ce44362a401d",
+      "parent_id": "328d4ce3-b890-4737-8ef1-8bc0b934b3c6",
+      "seconds": 131.32,
+      "tokens": 6069,
+      "prompt_tokens": 4601,
+      "completion_tokens": 1468,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9995,
+        "distance_score": 0.9889,
+        "combined_score": 1.4947,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 40,
+      "outcome": "program",
+      "program_id": "067cbdb2-2b6d-4ccd-b90c-9a8c33abac8d",
+      "parent_id": "3fae1c83-aa98-402b-8df6-4396fc97ecb3",
+      "seconds": 179.27,
+      "tokens": 6558,
+      "prompt_tokens": 4600,
+      "completion_tokens": 1958,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9937,
+        "combined_score": 1.4969,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 41,
+      "outcome": "program",
+      "program_id": "44fc456a-b307-46a1-a1a4-bb7deea7a12c",
+      "parent_id": "3fae1c83-aa98-402b-8df6-4396fc97ecb3",
+      "seconds": 75.6,
+      "tokens": 5997,
+      "prompt_tokens": 5172,
+      "completion_tokens": 825,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9905,
+        "combined_score": 1.4955,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 42,
+      "outcome": "program",
+      "program_id": "078aa1c1-1897-40eb-838b-7cc84be262fb",
+      "parent_id": "864b5701-5e9e-4043-a101-486501cd34ba",
+      "seconds": 115.69,
+      "tokens": 5905,
+      "prompt_tokens": 4600,
+      "completion_tokens": 1305,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9995,
+        "distance_score": 0.9893,
+        "combined_score": 1.4948,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 43,
+      "outcome": "program",
+      "program_id": "f90dc69a-4837-4050-a15d-9b99342f17e2",
+      "parent_id": "da48be45-1215-4a46-b42b-aa9a0fe7dcc8",
+      "seconds": 97.07,
+      "tokens": 5672,
+      "prompt_tokens": 4574,
+      "completion_tokens": 1098,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9898,
+        "combined_score": 1.4951,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 44,
+      "outcome": "program",
+      "program_id": "5e07c255-bcd9-402a-a60b-c165d857e468",
+      "parent_id": "67340473-a69f-4a3b-aff2-a61095e309c5",
+      "seconds": 116.27,
+      "tokens": 5909,
+      "prompt_tokens": 4600,
+      "completion_tokens": 1309,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9941,
+        "combined_score": 1.4971,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 45,
+      "outcome": "program",
+      "program_id": "bfb3647d-c659-4179-aa10-16c073cf7144",
+      "parent_id": "10720fb1-cd29-4429-9332-0e7c4407639a",
+      "seconds": 177.59,
+      "tokens": 6488,
+      "prompt_tokens": 4558,
+      "completion_tokens": 1930,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9928,
+        "combined_score": 1.4965,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 46,
+      "outcome": "program",
+      "program_id": "f7f8954b-ce83-45be-8694-311a7b532e08",
+      "parent_id": "80f76dc0-364d-43d1-8e4d-fbcac362fa20",
+      "seconds": 151.48,
+      "tokens": 6255,
+      "prompt_tokens": 4563,
+      "completion_tokens": 1692,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9932,
+        "combined_score": 1.4967,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 47,
+      "outcome": "program",
+      "program_id": "10983153-cd79-4430-93bb-963ad4410a6f",
+      "parent_id": "ac1281de-4b91-44fb-808c-b22ab0ed5791",
+      "seconds": 175.89,
+      "tokens": 6983,
+      "prompt_tokens": 5199,
+      "completion_tokens": 1784,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9921,
+        "combined_score": 1.4962,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 48,
+      "outcome": "program",
+      "program_id": "37114f9d-7f85-459a-933e-4db131b450b0",
+      "parent_id": "4a0b3cf2-c54f-44f3-87d8-f884f5a05d09",
+      "seconds": 151.16,
+      "tokens": 6755,
+      "prompt_tokens": 5199,
+      "completion_tokens": 1556,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.99,
+        "combined_score": 1.4952,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 49,
+      "outcome": "program",
+      "program_id": "8484380d-ef48-475d-997f-f0be09817f2d",
+      "parent_id": "21fbc2a2-2e05-4e9f-a2bf-6ad336550991",
+      "seconds": 108.37,
+      "tokens": 5828,
+      "prompt_tokens": 4605,
+      "completion_tokens": 1223,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9803,
+        "distance_score": 0.554,
+        "combined_score": 1.0276,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 50,
+      "outcome": "program",
+      "program_id": "bb7aa6c9-6d2c-494e-86d6-b15d945ea057",
+      "parent_id": "067cbdb2-2b6d-4ccd-b90c-9a8c33abac8d",
+      "seconds": 58.76,
+      "tokens": 5254,
+      "prompt_tokens": 4602,
+      "completion_tokens": 652,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9997,
+        "distance_score": 0.9959,
+        "combined_score": 1.4979,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 51,
+      "outcome": "program",
+      "program_id": "33ff26f2-a3a5-4ff4-9de2-e1863e81236e",
+      "parent_id": "bfb3647d-c659-4179-aa10-16c073cf7144",
+      "seconds": 81.37,
+      "tokens": 5494,
+      "prompt_tokens": 4574,
+      "completion_tokens": 920,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9905,
+        "combined_score": 1.4954,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 52,
+      "outcome": "program",
+      "program_id": "1f9f6830-575d-48cd-9fae-505ffa78d0a3",
+      "parent_id": "bb7aa6c9-6d2c-494e-86d6-b15d945ea057",
+      "seconds": 86.61,
+      "tokens": 5525,
+      "prompt_tokens": 4542,
+      "completion_tokens": 983,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9931,
+        "combined_score": 1.4966,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 53,
+      "outcome": "program",
+      "program_id": "8edab8a8-c98b-4f4d-86fa-892a86bd1d1d",
+      "parent_id": "ac1281de-4b91-44fb-808c-b22ab0ed5791",
+      "seconds": 117.4,
+      "tokens": 5887,
+      "prompt_tokens": 4555,
+      "completion_tokens": 1332,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9997,
+        "distance_score": 0.9952,
+        "combined_score": 1.4976,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 54,
+      "outcome": "program",
+      "program_id": "31ba2186-e2f1-4796-a797-f0764e16aeb3",
+      "parent_id": "3808fe6f-ecb3-49fd-86f8-2885028f98f3",
+      "seconds": 184.14,
+      "tokens": 7042,
+      "prompt_tokens": 5154,
+      "completion_tokens": 1888,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9997,
+        "distance_score": 0.9947,
+        "combined_score": 1.4973,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 55,
+      "outcome": "program",
+      "program_id": "30afc385-6de2-4018-ba32-c3fb715284ef",
+      "parent_id": "84a640e9-871e-48ef-9c03-65c03f4fbb06",
+      "seconds": 88.18,
+      "tokens": 6093,
+      "prompt_tokens": 5161,
+      "completion_tokens": 932,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9925,
+        "combined_score": 1.4964,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 56,
+      "outcome": "program",
+      "program_id": "76801df2-d703-4e27-8644-bf551e551350",
+      "parent_id": "bb7aa6c9-6d2c-494e-86d6-b15d945ea057",
+      "seconds": 43.52,
+      "tokens": 5073,
+      "prompt_tokens": 4580,
+      "completion_tokens": 493,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9941,
+        "combined_score": 1.4971,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 57,
+      "outcome": "program",
+      "program_id": "4ea11c61-8be7-4791-b7f4-1710bf77155e",
+      "parent_id": "10720fb1-cd29-4429-9332-0e7c4407639a",
+      "seconds": 184.37,
+      "tokens": 6597,
+      "prompt_tokens": 4566,
+      "completion_tokens": 2031,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9997,
+        "distance_score": 0.9963,
+        "combined_score": 1.4981,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 58,
+      "outcome": "program",
+      "program_id": "88e00f26-7878-408a-afc7-e71db75a87be",
+      "parent_id": "76801df2-d703-4e27-8644-bf551e551350",
+      "seconds": 95.95,
+      "tokens": 5683,
+      "prompt_tokens": 4595,
+      "completion_tokens": 1088,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9929,
+        "combined_score": 1.4965,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 59,
+      "outcome": "program",
+      "program_id": "856dbfdd-72a5-4f48-9588-7393ef706acf",
+      "parent_id": "1b02db0a-631a-46da-8a40-94e61c361844",
+      "seconds": 90.34,
+      "tokens": 5669,
+      "prompt_tokens": 4641,
+      "completion_tokens": 1028,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9899,
+        "distance_score": 0.7116,
+        "combined_score": 1.3626,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 60,
+      "outcome": "program",
+      "program_id": "18d96a65-6522-4f51-a931-df5731c12393",
+      "parent_id": "76801df2-d703-4e27-8644-bf551e551350",
+      "seconds": 110.84,
+      "tokens": 5905,
+      "prompt_tokens": 4642,
+      "completion_tokens": 1263,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9937,
+        "combined_score": 1.4969,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 61,
+      "outcome": "program",
+      "program_id": "de5e1c9e-f4ee-4771-927e-79d8351299a3",
+      "parent_id": "8edab8a8-c98b-4f4d-86fa-892a86bd1d1d",
+      "seconds": 135.88,
+      "tokens": 6168,
+      "prompt_tokens": 4642,
+      "completion_tokens": 1526,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9944,
+        "combined_score": 1.4972,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 62,
+      "outcome": "program",
+      "program_id": "dbd16479-4726-4dc5-a2f6-3182e89358ee",
+      "parent_id": "80f76dc0-364d-43d1-8e4d-fbcac362fa20",
+      "seconds": 113.92,
+      "tokens": 6417,
+      "prompt_tokens": 5202,
+      "completion_tokens": 1215,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.992,
+        "combined_score": 1.4961,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 63,
+      "outcome": "program",
+      "program_id": "f781f395-2be3-438f-baa5-b7e04a639e4e",
+      "parent_id": "f7f8954b-ce83-45be-8694-311a7b532e08",
+      "seconds": 168.05,
+      "tokens": 6946,
+      "prompt_tokens": 5204,
+      "completion_tokens": 1742,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9937,
+        "combined_score": 1.4969,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 64,
+      "outcome": "program",
+      "program_id": "29f0677d-f896-49c3-8a5a-8e4eb5c3e27e",
+      "parent_id": "bb7aa6c9-6d2c-494e-86d6-b15d945ea057",
+      "seconds": 126.65,
+      "tokens": 6575,
+      "prompt_tokens": 5241,
+      "completion_tokens": 1334,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9941,
+        "combined_score": 1.4971,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 65,
+      "outcome": "program",
+      "program_id": "3a684615-f68f-4b46-903e-a8a8da8d3293",
+      "parent_id": "8edab8a8-c98b-4f4d-86fa-892a86bd1d1d",
+      "seconds": 159.0,
+      "tokens": 6452,
+      "prompt_tokens": 4642,
+      "completion_tokens": 1810,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9899,
+        "distance_score": 0.7126,
+        "combined_score": 1.3631,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 66,
+      "outcome": "program",
+      "program_id": "ce8d0e76-e4f8-494a-a834-58af6c765d78",
+      "parent_id": "de5e1c9e-f4ee-4771-927e-79d8351299a3",
+      "seconds": 107.07,
+      "tokens": 5862,
+      "prompt_tokens": 4643,
+      "completion_tokens": 1219,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9899,
+        "distance_score": 0.7115,
+        "combined_score": 1.3626,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 67,
+      "outcome": "program",
+      "program_id": "6b1b3544-5878-4bbe-9989-4b0cf3a07666",
+      "parent_id": "8edab8a8-c98b-4f4d-86fa-892a86bd1d1d",
+      "seconds": 68.54,
+      "tokens": 5472,
+      "prompt_tokens": 4642,
+      "completion_tokens": 830,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9899,
+        "distance_score": 0.7103,
+        "combined_score": 1.362,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 68,
+      "outcome": "program",
+      "program_id": "6a32bb9b-089b-4551-a500-27066d185c03",
+      "parent_id": "29f0677d-f896-49c3-8a5a-8e4eb5c3e27e",
+      "seconds": 94.36,
+      "tokens": 6253,
+      "prompt_tokens": 5243,
+      "completion_tokens": 1010,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9934,
+        "combined_score": 1.4968,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 69,
+      "outcome": "program",
+      "program_id": "32115453-c97f-42df-950b-82865b37a247",
+      "parent_id": "21fbc2a2-2e05-4e9f-a2bf-6ad336550991",
+      "seconds": 71.97,
+      "tokens": 5465,
+      "prompt_tokens": 4646,
+      "completion_tokens": 819,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9103,
+        "distance_score": 0.2005,
+        "combined_score": 0.5011
+      }
+    },
+    {
+      "iteration": 70,
+      "outcome": "program",
+      "program_id": "9312d42e-56e8-4f5d-8975-27c8ff0f6d9e",
+      "parent_id": "5e07c255-bcd9-402a-a60b-c165d857e468",
+      "seconds": 235.26,
+      "tokens": 7612,
+      "prompt_tokens": 5244,
+      "completion_tokens": 2368,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9935,
+        "combined_score": 1.4968,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 71,
+      "outcome": "program",
+      "program_id": "0089ace6-f13c-4bad-a73f-8726f7dae147",
+      "parent_id": "31ba2186-e2f1-4796-a797-f0764e16aeb3",
+      "seconds": 91.07,
+      "tokens": 6215,
+      "prompt_tokens": 5241,
+      "completion_tokens": 974,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9899,
+        "distance_score": 0.7112,
+        "combined_score": 1.3625,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 72,
+      "outcome": "program",
+      "program_id": "95a34e95-6a13-4554-bb57-c39fc1762e16",
+      "parent_id": "bb7aa6c9-6d2c-494e-86d6-b15d945ea057",
+      "seconds": 83.84,
+      "tokens": 6142,
+      "prompt_tokens": 5242,
+      "completion_tokens": 900,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9922,
+        "combined_score": 1.4962,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 73,
+      "outcome": "program",
+      "program_id": "cc3d1aa7-3395-40ba-95c8-1c154153e07b",
+      "parent_id": "8edab8a8-c98b-4f4d-86fa-892a86bd1d1d",
+      "seconds": 134.65,
+      "tokens": 6665,
+      "prompt_tokens": 5242,
+      "completion_tokens": 1423,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9897,
+        "combined_score": 1.4951,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 74,
+      "outcome": "program",
+      "program_id": "b76603f9-0765-4ff6-b11e-e4451955a85e",
+      "parent_id": "76801df2-d703-4e27-8644-bf551e551350",
+      "seconds": 362.49,
+      "tokens": 8724,
+      "prompt_tokens": 5214,
+      "completion_tokens": 3510,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9997,
+        "distance_score": 0.9951,
+        "combined_score": 1.4975,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 75,
+      "outcome": "program",
+      "program_id": "ba61dcbc-e499-40f9-a277-8b735c2a8452",
+      "parent_id": "f781f395-2be3-438f-baa5-b7e04a639e4e",
+      "seconds": 141.68,
+      "tokens": 6670,
+      "prompt_tokens": 5206,
+      "completion_tokens": 1464,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9899,
+        "distance_score": 0.7101,
+        "combined_score": 1.362,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 76,
+      "outcome": "program",
+      "program_id": "7cfdd0ed-26b5-48f5-a26c-7014eeb892a1",
+      "parent_id": "5e07c255-bcd9-402a-a60b-c165d857e468",
+      "seconds": 272.36,
+      "tokens": 7944,
+      "prompt_tokens": 5243,
+      "completion_tokens": 2701,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9919,
+        "combined_score": 1.4961,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 77,
+      "outcome": "program",
+      "program_id": "21ee5ef4-5d75-4f7e-84ff-f72659293442",
+      "parent_id": "8edab8a8-c98b-4f4d-86fa-892a86bd1d1d",
+      "seconds": 96.2,
+      "tokens": 6279,
+      "prompt_tokens": 5242,
+      "completion_tokens": 1037,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9923,
+        "combined_score": 1.4963,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 78,
+      "outcome": "program",
+      "program_id": "3cecc6a2-95cf-40a3-9b11-f956a222fec1",
+      "parent_id": "29f0677d-f896-49c3-8a5a-8e4eb5c3e27e",
+      "seconds": 189.62,
+      "tokens": 7186,
+      "prompt_tokens": 5242,
+      "completion_tokens": 1944,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9943,
+        "combined_score": 1.4972,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 79,
+      "outcome": "program",
+      "program_id": "539d8351-800b-4b62-adb7-e32be03e9645",
+      "parent_id": "1b02db0a-631a-46da-8a40-94e61c361844",
+      "seconds": 58.31,
+      "tokens": 5844,
+      "prompt_tokens": 5241,
+      "completion_tokens": 603,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9908,
+        "combined_score": 1.4956,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 80,
+      "outcome": "program",
+      "program_id": "cfb1a4bc-f77b-4e61-bdc0-73ebaaa976d4",
+      "parent_id": "4ea11c61-8be7-4791-b7f4-1710bf77155e",
+      "seconds": 146.7,
+      "tokens": 7184,
+      "prompt_tokens": 5755,
+      "completion_tokens": 1429,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9915,
+        "combined_score": 1.4959,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 81,
+      "outcome": "program",
+      "program_id": "ba78ce9e-3944-4fc7-bb98-191d39e3a68d",
+      "parent_id": "84a640e9-871e-48ef-9c03-65c03f4fbb06",
+      "seconds": 144.97,
+      "tokens": 6698,
+      "prompt_tokens": 5228,
+      "completion_tokens": 1470,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9927,
+        "combined_score": 1.4964,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 82,
+      "outcome": "program",
+      "program_id": "df16be38-d7dc-4300-ac8a-ee4027e8b194",
+      "parent_id": "f781f395-2be3-438f-baa5-b7e04a639e4e",
+      "seconds": 109.66,
+      "tokens": 6340,
+      "prompt_tokens": 5169,
+      "completion_tokens": 1171,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9917,
+        "combined_score": 1.496,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 83,
+      "outcome": "program",
+      "program_id": "6d29732f-f695-485a-b06f-dd595d12418e",
+      "parent_id": "067cbdb2-2b6d-4ccd-b90c-9a8c33abac8d",
+      "seconds": 214.58,
+      "tokens": 7376,
+      "prompt_tokens": 5216,
+      "completion_tokens": 2160,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9949,
+        "combined_score": 1.4974,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 84,
+      "outcome": "program",
+      "program_id": "e6606c90-99d2-44ba-a9aa-229c1b8ea18d",
+      "parent_id": "bb7aa6c9-6d2c-494e-86d6-b15d945ea057",
+      "seconds": 55.38,
+      "tokens": 5813,
+      "prompt_tokens": 5242,
+      "completion_tokens": 571,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9939,
+        "combined_score": 1.497,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 85,
+      "outcome": "program",
+      "program_id": "39814fbe-4923-4f98-bc3d-dae9f6a67bd7",
+      "parent_id": "21ee5ef4-5d75-4f7e-84ff-f72659293442",
+      "seconds": 100.39,
+      "tokens": 6274,
+      "prompt_tokens": 5216,
+      "completion_tokens": 1058,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9913,
+        "combined_score": 1.4958,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 86,
+      "outcome": "program",
+      "program_id": "51eb1536-dba9-4e20-8dde-445d6bc21b33",
+      "parent_id": "da48be45-1215-4a46-b42b-aa9a0fe7dcc8",
+      "seconds": 211.43,
+      "tokens": 7333,
+      "prompt_tokens": 5188,
+      "completion_tokens": 2145,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9942,
+        "combined_score": 1.4971,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 87,
+      "outcome": "program",
+      "program_id": "53c66e63-f882-46ea-b8b4-af2841f1426a",
+      "parent_id": "84a640e9-871e-48ef-9c03-65c03f4fbb06",
+      "seconds": 89.93,
+      "tokens": 6170,
+      "prompt_tokens": 5201,
+      "completion_tokens": 969,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9997,
+        "distance_score": 0.9942,
+        "combined_score": 1.4971,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 88,
+      "outcome": "program",
+      "program_id": "af328907-4ef3-4eda-963e-916f02cbe535",
+      "parent_id": "29f0677d-f896-49c3-8a5a-8e4eb5c3e27e",
+      "seconds": 119.58,
+      "tokens": 6462,
+      "prompt_tokens": 5215,
+      "completion_tokens": 1247,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9997,
+        "distance_score": 0.9945,
+        "combined_score": 1.4973,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 89,
+      "outcome": "program",
+      "program_id": "94ac5040-7449-4220-a8e9-bb821c453015",
+      "parent_id": "b76603f9-0765-4ff6-b11e-e4451955a85e",
+      "seconds": 102.49,
+      "tokens": 6318,
+      "prompt_tokens": 5239,
+      "completion_tokens": 1079,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9927,
+        "combined_score": 1.4964,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 90,
+      "outcome": "program",
+      "program_id": "86e8c68c-1917-497e-be9a-314d58ed9156",
+      "parent_id": "b0e95681-6ebf-4349-87c2-90b545e15d8e",
+      "seconds": 167.99,
+      "tokens": 6953,
+      "prompt_tokens": 5241,
+      "completion_tokens": 1712,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9952,
+        "combined_score": 1.4976,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 91,
+      "outcome": "program",
+      "program_id": "d2a18525-996d-4ad4-abbc-adab5e2fbd5b",
+      "parent_id": "bb7aa6c9-6d2c-494e-86d6-b15d945ea057",
+      "seconds": 163.84,
+      "tokens": 6942,
+      "prompt_tokens": 5240,
+      "completion_tokens": 1702,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9893,
+        "combined_score": 1.4949,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 92,
+      "outcome": "program",
+      "program_id": "62f3474f-e565-484c-ad86-73b56bff86a6",
+      "parent_id": "51eb1536-dba9-4e20-8dde-445d6bc21b33",
+      "seconds": 154.45,
+      "tokens": 6801,
+      "prompt_tokens": 5215,
+      "completion_tokens": 1586,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9997,
+        "distance_score": 0.9942,
+        "combined_score": 1.4971,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 93,
+      "outcome": "program",
+      "program_id": "02ca6c19-a4ef-44b4-9af2-2fedf55a2c8d",
+      "parent_id": "6d29732f-f695-485a-b06f-dd595d12418e",
+      "seconds": 158.33,
+      "tokens": 6858,
+      "prompt_tokens": 5241,
+      "completion_tokens": 1617,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9911,
+        "combined_score": 1.4957,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 94,
+      "outcome": "program",
+      "program_id": "33532e00-7be3-483c-9914-1bb703848922",
+      "parent_id": "6d29732f-f695-485a-b06f-dd595d12418e",
+      "seconds": 59.04,
+      "tokens": 5853,
+      "prompt_tokens": 5241,
+      "completion_tokens": 612,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9932,
+        "combined_score": 1.4967,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 95,
+      "outcome": "program",
+      "program_id": "2edada50-ce0c-4d1f-916f-f517ad9664a7",
+      "parent_id": "328d4ce3-b890-4737-8ef1-8bc0b934b3c6",
+      "seconds": 85.76,
+      "tokens": 6136,
+      "prompt_tokens": 5241,
+      "completion_tokens": 895,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9939,
+        "combined_score": 1.497,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 96,
+      "outcome": "program",
+      "program_id": "d853b641-5c73-4334-8622-683022b80117",
+      "parent_id": "af328907-4ef3-4eda-963e-916f02cbe535",
+      "seconds": 259.82,
+      "tokens": 7811,
+      "prompt_tokens": 5242,
+      "completion_tokens": 2569,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9997,
+        "distance_score": 0.9947,
+        "combined_score": 1.4974,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 97,
+      "outcome": "program",
+      "program_id": "811c4e8d-aa05-41a1-9ef7-27e7726222ab",
+      "parent_id": "bb7aa6c9-6d2c-494e-86d6-b15d945ea057",
+      "seconds": 62.32,
+      "tokens": 5875,
+      "prompt_tokens": 5214,
+      "completion_tokens": 661,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9997,
+        "distance_score": 0.9947,
+        "combined_score": 1.4974,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 98,
+      "outcome": "program",
+      "program_id": "56af3535-0b04-470b-9454-d6112e399d26",
+      "parent_id": "6a32bb9b-089b-4551-a500-27066d185c03",
+      "seconds": 202.99,
+      "tokens": 7292,
+      "prompt_tokens": 5242,
+      "completion_tokens": 2050,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9934,
+        "combined_score": 1.4968,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 99,
+      "outcome": "program",
+      "program_id": "b33ea5ad-9e78-4983-ad5c-d6ffef5a4e0c",
+      "parent_id": "de5e1c9e-f4ee-4771-927e-79d8351299a3",
+      "seconds": 129.6,
+      "tokens": 6554,
+      "prompt_tokens": 5216,
+      "completion_tokens": 1338,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9924,
+        "combined_score": 1.4963,
+        "reliability_score": 1.0
+      }
+    },
+    {
+      "iteration": 100,
+      "outcome": "program",
+      "program_id": "a91daa02-aa88-46f3-8ba9-5959fb138473",
+      "parent_id": "84a640e9-871e-48ef-9c03-65c03f4fbb06",
+      "seconds": 77.92,
+      "tokens": 6036,
+      "prompt_tokens": 5228,
+      "completion_tokens": 808,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9996,
+        "distance_score": 0.9913,
+        "combined_score": 1.4958,
+        "reliability_score": 1.0
+      }
+    }
+  ]
+}

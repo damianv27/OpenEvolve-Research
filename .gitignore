@@ -1,0 +1,35 @@
+# Python / tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Model weights
+models/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+
+# Large raw run outputs
+checkpoints/
+evolution_trace*.jsonl
+evolution_trace*.jsonl.gz
+results/**/*.zip
+runs/
+outputs/
+
+# Run logs under results/ are small and are kept
+*.log
+!results/**/logs/*.log
+
+.DS_Store
+Thumbs.db

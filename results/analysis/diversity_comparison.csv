@@ -1,0 +1,5 @@
+metric,1 island median,1 island range,5 islands median,5 islands range,"p (exact, two-sided)"
+Code diversity,0.0845,0.0272 - 0.1277,0.1373,0.113 - 0.1575,0.016
+Unique programs (of 50),19,18 - 21,22,21 - 29,0.016
+Deepest lineage (generations),10,6 - 10,7,7 - 9,0.135
+Programs scoring >= 1.49,45,14 - 49,30,24 - 46,0.389

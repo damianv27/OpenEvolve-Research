@@ -1,0 +1,5 @@
+metric,1 island median,1 island range,5 islands median,5 islands range,U (1 island),"p (exact, two-sided)"
+Best generated score,1.4981,1.4936 - 1.4996,1.499,1.4975 - 1.4995,11.5,0.873
+Attempts until best >= 1.49,4,1 - 8,8,1 - 15,6.0,0.246
+Invalid fraction,0.02,0.0 - 0.07,0.05,0.02 - 0.11,6.0,0.214
+Total tokens,658045,574139 - 682952,572742,563588 - 630470,23.0,0.032

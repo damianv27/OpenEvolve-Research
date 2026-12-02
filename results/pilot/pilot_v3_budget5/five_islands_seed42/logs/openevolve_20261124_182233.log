@@ -1,0 +1,54 @@
+2026-11-24 18:22:33,995 - openevolve.controller - INFO - Logging to D:\Fall26\ai-discov-proj\openevolve-study\results\pilot\pilot_v3_budget5\five_islands_seed42\logs\openevolve_20261124_182233.log
+2026-11-24 18:22:34,114 - openevolve.controller - INFO - Set random seed to 42 for reproducibility
+2026-11-24 18:22:34,347 - openevolve.llm.openai - INFO - Initialized OpenAI LLM with model: qwen3:8b
+2026-11-24 18:22:34,347 - openevolve.llm.ensemble - INFO - Initialized LLM ensemble with models: qwen3:8b (weight: 1.00)
+2026-11-24 18:22:34,352 - openevolve.prompt.sampler - INFO - Initialized prompt sampler
+2026-11-24 18:22:34,353 - openevolve.prompt.sampler - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-11-24 18:22:34,354 - openevolve.database - INFO - Initialized program database with 0 programs
+2026-11-24 18:22:34,357 - openevolve.evaluator - INFO - Successfully loaded evaluation function from D:\Fall26\ai-discov-proj\openevolve\examples\function_minimization\evaluator.py
+2026-11-24 18:22:34,357 - openevolve.evaluator - INFO - Initialized evaluator with D:\Fall26\ai-discov-proj\openevolve\examples\function_minimization\evaluator.py
+2026-11-24 18:22:34,357 - openevolve.controller - INFO - Initialized OpenEvolve with D:\Fall26\ai-discov-proj\openevolve\examples\function_minimization\initial_program.py
+2026-11-24 18:22:34,358 - openevolve.evolution_trace - INFO - Evolution tracer initialized: D:\Fall26\ai-discov-proj\openevolve-study\results\pilot\pilot_v3_budget5\five_islands_seed42\evolution_trace.jsonl
+2026-11-24 18:22:34,358 - openevolve.controller - INFO - Evolution tracing enabled: D:\Fall26\ai-discov-proj\openevolve-study\results\pilot\pilot_v3_budget5\five_islands_seed42\evolution_trace.jsonl
+2026-11-24 18:22:34,358 - openevolve.controller - INFO - Adding initial program to database
+2026-11-24 18:22:34,381 - openevolve.evaluator - INFO - Evaluated program 6496df0c-53e3-4e5d-8929-74d5ac63beb7 in 0.02s: runs_successfully=1.0000, value_score=0.9418, distance_score=0.7566, combined_score=1.2148
+2026-11-24 18:22:34,381 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 0}
+2026-11-24 18:22:34,382 - openevolve.controller - INFO - Stored artifacts for initial program
+2026-11-24 18:22:34,383 - openevolve.process_parallel - INFO - Initialized process parallel controller with 1 workers
+2026-11-24 18:22:34,383 - openevolve.process_parallel - INFO - Set max None tasks per child
+2026-11-24 18:22:34,384 - openevolve.process_parallel - INFO - Started process pool with 1 processes
+2026-11-24 18:22:34,384 - openevolve.controller - INFO - Using island-based evolution with 5 islands
+2026-11-24 18:22:34,385 - openevolve.database - INFO - Island Status:
+2026-11-24 18:22:34,385 - openevolve.database - INFO -  * Island 0: 1 programs, best=1.2148, avg=1.2148, diversity=0.00, gen=0 (best: 6496df0c-53e3-4e5d-8929-74d5ac63beb7)
+2026-11-24 18:22:34,385 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-11-24 18:22:34,385 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-11-24 18:22:34,385 - openevolve.database - INFO -    Island 3: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-11-24 18:22:34,385 - openevolve.database - INFO -    Island 4: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-11-24 18:22:34,385 - openevolve.process_parallel - INFO - Starting process-based evolution from iteration 1 for 5 iterations (total: 6)
+2026-11-24 18:22:35,069 - openevolve.process_parallel - INFO - Early stopping disabled
+2026-11-24 18:24:43,118 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 9, 'diversity': 5}
+2026-11-24 18:24:43,119 - openevolve.process_parallel - INFO - Iteration 1: Program 8f196f27-2074-4475-ab24-663641fa2198 (parent: 6496df0c-53e3-4e5d-8929-74d5ac63beb7) completed in 127.94s | tokens: 3538 (prompt: 1508, completion: 2030)
+2026-11-24 18:24:43,119 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9103, distance_score=0.2004, combined_score=0.5011
+2026-11-24 18:26:44,695 - openevolve.database - INFO - New MAP-Elites cell occupied in island 1: {'complexity': 9, 'diversity': 9}
+2026-11-24 18:26:44,696 - openevolve.process_parallel - INFO - Iteration 2: Program 958d2065-6ae2-4c40-b59f-1a1879f4f3c5 (parent: 6496df0c-53e3-4e5d-8929-74d5ac63beb7) completed in 121.57s | tokens: 3421 (prompt: 1508, completion: 1913)
+2026-11-24 18:26:44,696 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.7372, distance_score=0.1990, combined_score=0.4175
+2026-11-24 18:30:16,309 - openevolve.database - INFO - New MAP-Elites cell occupied in island 2: {'complexity': 6, 'diversity': 4}
+2026-11-24 18:30:16,309 - openevolve.process_parallel - INFO - Iteration 3: Program 160fc9de-f491-4ed6-9e9d-bee6eee5f77c (parent: 6496df0c-53e3-4e5d-8929-74d5ac63beb7) completed in 211.62s | tokens: 4595 (prompt: 1508, completion: 3087)
+2026-11-24 18:30:16,310 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.3870, distance_score=0.1486, combined_score=0.2333
+2026-11-24 18:34:04,066 - openevolve.database - INFO - New MAP-Elites cell occupied in island 3: {'complexity': 4, 'diversity': 2}
+2026-11-24 18:34:04,067 - openevolve.process_parallel - INFO - Iteration 4: Program c600b9ed-9cc8-413d-9839-9ab46285c8a8 (parent: 6496df0c-53e3-4e5d-8929-74d5ac63beb7) completed in 227.75s | tokens: 4807 (prompt: 1508, completion: 3299)
+2026-11-24 18:34:04,067 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9094, distance_score=0.2009, combined_score=0.5008
+2026-11-24 18:36:12,376 - openevolve.database - INFO - New MAP-Elites cell occupied in island 4: {'complexity': 7, 'diversity': 2}
+2026-11-24 18:36:12,377 - openevolve.process_parallel - INFO - Iteration 5: Program 37272d8c-2cc0-4845-b92c-74cfd64af3ed (parent: 6496df0c-53e3-4e5d-8929-74d5ac63beb7) completed in 128.31s | tokens: 3496 (prompt: 1508, completion: 1988)
+2026-11-24 18:36:12,378 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.4655, distance_score=0.2895, combined_score=0.3951
+2026-11-24 18:36:12,378 - openevolve.process_parallel - INFO - ✅ Evolution completed - Maximum iterations reached
+2026-11-24 18:36:12,378 - openevolve.process_parallel - INFO - 📊 Total LLM Token Usage (5 calls): total_tokens=19857 (prompt_tokens=7540, completion_tokens=12317)
+2026-11-24 18:36:12,388 - openevolve.process_parallel - INFO - Stopped process pool
+2026-11-24 18:36:12,388 - openevolve.evolution_trace - INFO - Evolution tracing complete. Total traces: 5
+2026-11-24 18:36:12,388 - openevolve.evolution_trace - INFO - Improvement rate: 0.00%
+2026-11-24 18:36:12,388 - openevolve.evolution_trace - INFO - Best improvements: {'runs_successfully': 0.0, 'value_score': -0.031429684523719637, 'distance_score': -0.46712252716127634, 'combined_score': -0.7136926678874465}
+2026-11-24 18:36:12,388 - openevolve.evolution_trace - INFO - Worst declines: {'runs_successfully': 0.0, 'value_score': -0.5547352986474561, 'distance_score': -0.6079683310365294, 'combined_score': -0.9814379223352282}
+2026-11-24 18:36:12,388 - openevolve.controller - INFO - Evolution tracer closed
+2026-11-24 18:36:12,388 - openevolve.controller - INFO - Using tracked best program: 6496df0c-53e3-4e5d-8929-74d5ac63beb7
+2026-11-24 18:36:12,389 - openevolve.controller - INFO - Evolution complete. Best program has metrics: runs_successfully=1.0000, value_score=0.9418, distance_score=0.7566, combined_score=1.2148
+2026-11-24 18:36:12,401 - openevolve.controller - INFO - Saved best program to D:\Fall26\ai-discov-proj\openevolve-study\results\pilot\pilot_v3_budget5\five_islands_seed42\best\best_program.py with program info to D:\Fall26\ai-discov-proj\openevolve-study\results\pilot\pilot_v3_budget5\five_islands_seed42\best\best_program_info.json

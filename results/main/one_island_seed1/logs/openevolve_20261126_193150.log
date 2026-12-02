@@ -1,0 +1,656 @@
+2026-11-26 19:31:50,899 - openevolve.controller - INFO - Logging to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\logs\openevolve_20261126_193150.log
+2026-11-26 19:31:51,210 - openevolve.controller - INFO - Set random seed to 1 for reproducibility
+2026-11-26 19:31:51,328 - openevolve.llm.openai - INFO - Initialized OpenAI LLM with model: qwen3:8b
+2026-11-26 19:31:51,328 - openevolve.llm.ensemble - INFO - Initialized LLM ensemble with models: qwen3:8b (weight: 1.00)
+2026-11-26 19:31:51,387 - openevolve.prompt.sampler - INFO - Initialized prompt sampler
+2026-11-26 19:31:51,389 - openevolve.prompt.sampler - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-11-26 19:31:51,390 - openevolve.database - INFO - Initialized program database with 0 programs
+2026-11-26 19:31:51,405 - openevolve.evaluator - INFO - Successfully loaded evaluation function from D:\Fall26\ai-discov-proj\openevolve\examples\function_minimization\evaluator.py
+2026-11-26 19:31:51,405 - openevolve.evaluator - INFO - Initialized evaluator with D:\Fall26\ai-discov-proj\openevolve\examples\function_minimization\evaluator.py
+2026-11-26 19:31:51,405 - openevolve.controller - INFO - Initialized OpenEvolve with D:\Fall26\ai-discov-proj\openevolve\examples\function_minimization\initial_program.py
+2026-11-26 19:31:51,406 - openevolve.evolution_trace - INFO - Evolution tracer initialized: D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\evolution_trace.jsonl
+2026-11-26 19:31:51,406 - openevolve.controller - INFO - Evolution tracing enabled: D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\evolution_trace.jsonl
+2026-11-26 19:31:51,406 - openevolve.controller - INFO - Adding initial program to database
+2026-11-26 19:31:51,472 - openevolve.evaluator - INFO - Evaluated program 9474bc8f-58d5-4b0d-a2ab-dbaaf5f0ea91 in 0.07s: runs_successfully=1.0000, value_score=0.9788, distance_score=0.8767, combined_score=1.4286, reliability_score=1.0000
+2026-11-26 19:31:51,473 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 0}
+2026-11-26 19:31:51,473 - openevolve.controller - INFO - Stored artifacts for initial program
+2026-11-26 19:31:51,475 - openevolve.process_parallel - INFO - Initialized process parallel controller with 1 workers
+2026-11-26 19:31:51,475 - openevolve.process_parallel - INFO - Set max None tasks per child
+2026-11-26 19:31:51,476 - openevolve.process_parallel - INFO - Started process pool with 1 processes
+2026-11-26 19:31:51,476 - openevolve.controller - INFO - Using island-based evolution with 1 islands
+2026-11-26 19:31:51,476 - openevolve.database - INFO - Island Status:
+2026-11-26 19:31:51,476 - openevolve.database - INFO -  * Island 0: 1 programs, best=1.4286, avg=1.4286, diversity=0.00, gen=0 (best: 9474bc8f-58d5-4b0d-a2ab-dbaaf5f0ea91)
+2026-11-26 19:31:51,476 - openevolve.process_parallel - INFO - Starting process-based evolution from iteration 1 for 100 iterations (total: 101)
+2026-11-26 19:31:52,435 - openevolve.process_parallel - INFO - Early stopping disabled
+2026-11-26 19:33:48,742 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 9, 'diversity': 5}
+2026-11-26 19:33:48,755 - openevolve.process_parallel - INFO - Iteration 1: Program c055a327-a6db-4527-9974-1e5ff76e45c4 (parent: 9474bc8f-58d5-4b0d-a2ab-dbaaf5f0ea91) completed in 116.20s | tokens: 3421 (prompt: 1619, completion: 1802)
+2026-11-26 19:33:48,756 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.2965, distance_score=0.1099, combined_score=0.1775
+2026-11-26 19:36:40,231 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 9, 'diversity': 0}
+2026-11-26 19:36:40,232 - openevolve.process_parallel - INFO - Iteration 2: Program ce618b72-8bfc-471d-af3b-661d29d429a0 (parent: 9474bc8f-58d5-4b0d-a2ab-dbaaf5f0ea91) completed in 171.49s | tokens: 4107 (prompt: 1619, completion: 2488)
+2026-11-26 19:36:40,232 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.8834, distance_score=0.7730, combined_score=1.1749
+2026-11-26 19:39:25,804 - openevolve.process_parallel - INFO - Iteration 3: Program dca6b447-7cf2-4de1-bac6-f02d0cf636ee (parent: 9474bc8f-58d5-4b0d-a2ab-dbaaf5f0ea91) completed in 165.57s | tokens: 4505 (prompt: 2259, completion: 2246)
+2026-11-26 19:39:25,804 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.7745, distance_score=0.2407, combined_score=0.4616, reliability_score=1.0000
+2026-11-26 19:42:31,227 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 8, 'diversity': 0}
+2026-11-26 19:42:31,228 - openevolve.process_parallel - INFO - Iteration 4: Program ba6173e0-c65f-4492-924f-a1d8728a5108 (parent: 9474bc8f-58d5-4b0d-a2ab-dbaaf5f0ea91) completed in 185.43s | tokens: 5262 (prompt: 2871, completion: 2391)
+2026-11-26 19:42:31,228 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.6180, distance_score=0.1500, combined_score=0.3446
+2026-11-26 19:45:25,527 - openevolve.process_parallel - INFO - Performing migration at iteration 5
+2026-11-26 19:45:25,527 - openevolve.database - INFO - Island Status:
+2026-11-26 19:45:25,527 - openevolve.database - INFO -  * Island 0: 6 programs, best=1.4286, avg=0.7873, diversity=15.03, gen=5 (best: 9474bc8f-58d5-4b0d-a2ab-dbaaf5f0ea91)
+2026-11-26 19:45:25,527 - openevolve.process_parallel - INFO - Iteration 5: Program 279994f1-a0e4-447d-a278-6bca87fb61ea (parent: ce618b72-8bfc-471d-af3b-661d29d429a0) completed in 174.30s | tokens: 5483 (prompt: 3313, completion: 2170)
+2026-11-26 19:45:25,527 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.8729, distance_score=0.7205, combined_score=1.1367
+2026-11-26 19:47:14,942 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 9, 'diversity': 9}
+2026-11-26 19:47:14,942 - openevolve.database - INFO - New best program 179efc1a-98f6-4a74-81f1-fbc2c4e66467 replaces 9474bc8f-58d5-4b0d-a2ab-dbaaf5f0ea91 (combined_score: 1.4286 → 1.4946, +0.0659)
+2026-11-26 19:47:14,943 - openevolve.process_parallel - INFO - Performing migration at iteration 6
+2026-11-26 19:47:14,944 - openevolve.database - INFO - Island Status:
+2026-11-26 19:47:14,944 - openevolve.database - INFO -  * Island 0: 7 programs, best=1.4946, avg=0.8884, diversity=100.65, gen=6 (best: 179efc1a-98f6-4a74-81f1-fbc2c4e66467)
+2026-11-26 19:47:14,944 - openevolve.process_parallel - INFO - Iteration 6: Program 179efc1a-98f6-4a74-81f1-fbc2c4e66467 (parent: ba6173e0-c65f-4492-924f-a1d8728a5108) completed in 109.40s | tokens: 5092 (prompt: 3753, completion: 1339)
+2026-11-26 19:47:14,944 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9995, distance_score=0.9887, combined_score=1.4946, reliability_score=1.0000
+2026-11-26 19:47:14,944 - openevolve.process_parallel - INFO - 🌟 New best solution found at iteration 6: 179efc1a-98f6-4a74-81f1-fbc2c4e66467
+2026-11-26 19:49:37,911 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 4, 'diversity': 4}
+2026-11-26 19:49:37,927 - openevolve.process_parallel - INFO - Performing migration at iteration 7
+2026-11-26 19:49:37,927 - openevolve.database - INFO - Island Status:
+2026-11-26 19:49:37,928 - openevolve.database - INFO -  * Island 0: 8 programs, best=1.4946, avg=0.9004, diversity=100.12, gen=7 (best: 179efc1a-98f6-4a74-81f1-fbc2c4e66467)
+2026-11-26 19:49:37,928 - openevolve.process_parallel - INFO - Iteration 7: Program 7b3c50e9-bebe-4e67-ad20-6df952bd02a9 (parent: ba6173e0-c65f-4492-924f-a1d8728a5108) completed in 142.98s | tokens: 5409 (prompt: 3658, completion: 1751)
+2026-11-26 19:49:37,928 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9700, distance_score=0.4517, combined_score=0.9846, reliability_score=1.0000
+2026-11-26 19:51:32,890 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 9, 'diversity': 8}
+2026-11-26 19:51:32,891 - openevolve.process_parallel - INFO - Performing migration at iteration 8
+2026-11-26 19:51:32,891 - openevolve.database - INFO - Island Status:
+2026-11-26 19:51:32,891 - openevolve.database - INFO -  * Island 0: 9 programs, best=1.4946, avg=0.9656, diversity=96.15, gen=8 (best: 179efc1a-98f6-4a74-81f1-fbc2c4e66467)
+2026-11-26 19:51:32,891 - openevolve.process_parallel - INFO - Iteration 8: Program 2ec2c3df-ab01-4ceb-a3cf-0bdf2880a858 (parent: 9474bc8f-58d5-4b0d-a2ab-dbaaf5f0ea91) completed in 114.97s | tokens: 5492 (prompt: 4126, completion: 1366)
+2026-11-26 19:51:32,891 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9989, distance_score=0.9739, combined_score=1.4874, reliability_score=1.0000
+2026-11-26 19:53:58,163 - openevolve.process_parallel - INFO - Performing migration at iteration 9
+2026-11-26 19:53:58,164 - openevolve.database - INFO - Island Status:
+2026-11-26 19:53:58,164 - openevolve.database - INFO -  * Island 0: 10 programs, best=1.4946, avg=1.0180, diversity=59.58, gen=9 (best: 179efc1a-98f6-4a74-81f1-fbc2c4e66467)
+2026-11-26 19:53:58,164 - openevolve.process_parallel - INFO - Iteration 9: Program 17f90fd9-acce-4f79-ba71-55f10106938b (parent: 279994f1-a0e4-447d-a278-6bca87fb61ea) completed in 145.27s | tokens: 6232 (prompt: 4581, completion: 1651)
+2026-11-26 19:53:58,164 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9991, distance_score=0.9772, combined_score=1.4891, reliability_score=1.0000
+2026-11-26 19:59:00,175 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 9, 'diversity': 6}
+2026-11-26 19:59:00,176 - openevolve.process_parallel - INFO - Performing migration at iteration 10
+2026-11-26 19:59:00,176 - openevolve.database - INFO - Island Status:
+2026-11-26 19:59:00,177 - openevolve.database - INFO -  * Island 0: 11 programs, best=1.4946, avg=1.0608, diversity=46.20, gen=10 (best: 179efc1a-98f6-4a74-81f1-fbc2c4e66467)
+2026-11-26 19:59:00,177 - openevolve.process_parallel - INFO - Iteration 10: Program 037cdb62-f2b6-402d-bfac-5aae1e335645 (parent: ba6173e0-c65f-4492-924f-a1d8728a5108) completed in 302.02s | tokens: 7989 (prompt: 4914, completion: 3075)
+2026-11-26 19:59:00,177 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9990, distance_score=0.9777, combined_score=1.4892, reliability_score=1.0000
+2026-11-26 19:59:00,177 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 10
+2026-11-26 19:59:00,179 - openevolve.database - INFO - Island Status:
+2026-11-26 19:59:00,179 - openevolve.database - INFO -  * Island 0: 11 programs, best=1.4946, avg=1.0608, diversity=46.20, gen=10 (best: 179efc1a-98f6-4a74-81f1-fbc2c4e66467)
+2026-11-26 19:59:00,210 - openevolve.database - INFO - Saved database with 11 programs to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_10
+2026-11-26 19:59:00,211 - openevolve.controller - INFO - Saved best program at checkpoint 10 with metrics: runs_successfully=1.0000, value_score=0.9995, distance_score=0.9887, combined_score=1.4946, reliability_score=1.0000
+2026-11-26 19:59:00,211 - openevolve.controller - INFO - Saved checkpoint at iteration 10 to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_10
+2026-11-26 20:03:43,379 - openevolve.process_parallel - INFO - Performing migration at iteration 11
+2026-11-26 20:03:43,379 - openevolve.database - INFO - Island Status:
+2026-11-26 20:03:43,379 - openevolve.database - INFO -  * Island 0: 12 programs, best=1.4946, avg=1.0964, diversity=46.20, gen=11 (best: 179efc1a-98f6-4a74-81f1-fbc2c4e66467)
+2026-11-26 20:03:43,379 - openevolve.process_parallel - INFO - Iteration 11: Program ddffa25c-a820-4cf3-b416-cbf28b6d1e62 (parent: ba6173e0-c65f-4492-924f-a1d8728a5108) completed in 283.20s | tokens: 8133 (prompt: 5368, completion: 2765)
+2026-11-26 20:03:43,379 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9990, distance_score=0.9749, combined_score=1.4879, reliability_score=1.0000
+2026-11-26 20:07:20,380 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 9, 'diversity': 5} (fitness: 0.177 -> 1.472)
+2026-11-26 20:07:20,381 - openevolve.process_parallel - INFO - Performing migration at iteration 12
+2026-11-26 20:07:20,381 - openevolve.database - INFO - Island Status:
+2026-11-26 20:07:20,381 - openevolve.database - INFO -  * Island 0: 12 programs, best=1.4946, avg=1.2043, diversity=46.20, gen=12 (best: 179efc1a-98f6-4a74-81f1-fbc2c4e66467)
+2026-11-26 20:07:20,381 - openevolve.process_parallel - INFO - Iteration 12: Program 7ec30d80-49f8-47a5-99f3-72da337e6613 (parent: 179efc1a-98f6-4a74-81f1-fbc2c4e66467) completed in 217.00s | tokens: 7464 (prompt: 5269, completion: 2195)
+2026-11-26 20:07:20,381 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9964, distance_score=0.9446, combined_score=1.4724, reliability_score=1.0000
+2026-11-26 20:09:19,916 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 9, 'diversity': 6} (fitness: 1.489 -> 1.491)
+2026-11-26 20:09:19,917 - openevolve.process_parallel - INFO - Performing migration at iteration 13
+2026-11-26 20:09:19,917 - openevolve.database - INFO - Island Status:
+2026-11-26 20:09:19,917 - openevolve.database - INFO -  * Island 0: 12 programs, best=1.4946, avg=1.2045, diversity=59.58, gen=13 (best: 179efc1a-98f6-4a74-81f1-fbc2c4e66467)
+2026-11-26 20:09:19,917 - openevolve.process_parallel - INFO - Iteration 13: Program ef6ac021-07fb-4821-8634-d257aa9fd72b (parent: dca6b447-7cf2-4de1-bac6-f02d0cf636ee) completed in 119.54s | tokens: 6570 (prompt: 5315, completion: 1255)
+2026-11-26 20:09:19,918 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9992, distance_score=0.9812, combined_score=1.4910, reliability_score=1.0000
+2026-11-26 20:12:40,894 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 9, 'diversity': 4}
+2026-11-26 20:12:40,895 - openevolve.process_parallel - INFO - Performing migration at iteration 14
+2026-11-26 20:12:40,895 - openevolve.database - INFO - Island Status:
+2026-11-26 20:12:40,896 - openevolve.database - INFO -  * Island 0: 13 programs, best=1.4946, avg=1.2258, diversity=59.58, gen=14 (best: 179efc1a-98f6-4a74-81f1-fbc2c4e66467)
+2026-11-26 20:12:40,896 - openevolve.process_parallel - INFO - Iteration 14: Program f8144f7c-9807-4a31-8dae-69fa247a4dee (parent: 17f90fd9-acce-4f79-ba71-55f10106938b) completed in 200.98s | tokens: 7435 (prompt: 5419, completion: 2016)
+2026-11-26 20:12:40,896 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9980, distance_score=0.9645, combined_score=1.4825, reliability_score=1.0000
+2026-11-26 20:15:30,654 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 9, 'diversity': 5} (fitness: 1.472 -> 1.499)
+2026-11-26 20:15:30,654 - openevolve.database - INFO - New best program 930a940e-b170-409b-bd6f-d86e0e15b9d8 replaces 179efc1a-98f6-4a74-81f1-fbc2c4e66467 (combined_score: 1.4946 → 1.4994, +0.0049)
+2026-11-26 20:15:30,677 - openevolve.process_parallel - INFO - Performing migration at iteration 15
+2026-11-26 20:15:30,677 - openevolve.database - INFO - Island Status:
+2026-11-26 20:15:30,677 - openevolve.database - INFO -  * Island 0: 13 programs, best=1.4994, avg=1.2279, diversity=59.58, gen=15 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:15:30,677 - openevolve.process_parallel - INFO - Iteration 15: Program 930a940e-b170-409b-bd6f-d86e0e15b9d8 (parent: 17f90fd9-acce-4f79-ba71-55f10106938b) completed in 169.75s | tokens: 7156 (prompt: 5423, completion: 1733)
+2026-11-26 20:15:30,677 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9993, combined_score=1.4994, reliability_score=1.0000
+2026-11-26 20:15:30,677 - openevolve.process_parallel - INFO - 🌟 New best solution found at iteration 15: 930a940e-b170-409b-bd6f-d86e0e15b9d8
+2026-11-26 20:17:23,270 - openevolve.process_parallel - INFO - Performing migration at iteration 16
+2026-11-26 20:17:23,271 - openevolve.database - INFO - Island Status:
+2026-11-26 20:17:23,271 - openevolve.database - INFO -  * Island 0: 14 programs, best=1.4994, avg=1.2452, diversity=59.58, gen=16 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:17:23,271 - openevolve.process_parallel - INFO - Iteration 16: Program 84b91a98-d7a5-4749-be87-7918968480c8 (parent: f8144f7c-9807-4a31-8dae-69fa247a4dee) completed in 112.61s | tokens: 7092 (prompt: 6031, completion: 1061)
+2026-11-26 20:17:23,271 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9956, distance_score=0.9403, combined_score=1.4698, reliability_score=1.0000
+2026-11-26 20:18:13,256 - openevolve.process_parallel - INFO - Performing migration at iteration 17
+2026-11-26 20:18:13,257 - openevolve.database - INFO - Island Status:
+2026-11-26 20:18:13,257 - openevolve.database - INFO -  * Island 0: 15 programs, best=1.4994, avg=1.2621, diversity=59.58, gen=17 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:18:13,257 - openevolve.process_parallel - INFO - Iteration 17: Program fc81328c-fa6e-4478-9b64-ed3e644b488f (parent: f8144f7c-9807-4a31-8dae-69fa247a4dee) completed in 49.97s | tokens: 6412 (prompt: 5948, completion: 464)
+2026-11-26 20:18:13,257 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9986, combined_score=1.4991, reliability_score=1.0000
+2026-11-26 20:21:05,939 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 9, 'diversity': 4} (fitness: 1.483 -> 1.499)
+2026-11-26 20:21:05,939 - openevolve.process_parallel - INFO - Performing migration at iteration 18
+2026-11-26 20:21:05,940 - openevolve.database - INFO - Island Status:
+2026-11-26 20:21:05,940 - openevolve.database - INFO -  * Island 0: 15 programs, best=1.4994, avg=1.2632, diversity=49.33, gen=18 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:21:05,940 - openevolve.process_parallel - INFO - Iteration 18: Program 61edc12f-cd16-4339-9f72-45d4710ce166 (parent: ef6ac021-07fb-4821-8634-d257aa9fd72b) completed in 172.71s | tokens: 7510 (prompt: 5853, completion: 1657)
+2026-11-26 20:21:05,940 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9985, combined_score=1.4991, reliability_score=1.0000
+2026-11-26 20:22:55,189 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 9, 'diversity': 3}
+2026-11-26 20:22:55,190 - openevolve.database - INFO - Island 0 MAP-Elites coverage reached 10.0% (10/100 cells)
+2026-11-26 20:22:55,191 - openevolve.process_parallel - INFO - Performing migration at iteration 19
+2026-11-26 20:22:55,192 - openevolve.database - INFO - Island Status:
+2026-11-26 20:22:55,192 - openevolve.database - INFO -  * Island 0: 16 programs, best=1.4994, avg=1.1843, diversity=46.40, gen=19 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:22:55,192 - openevolve.process_parallel - INFO - Iteration 19: Program 2a025f49-68f5-447a-8563-fa225809f49d (parent: dca6b447-7cf2-4de1-bac6-f02d0cf636ee) completed in 109.24s | tokens: 6576 (prompt: 5454, completion: 1122)
+2026-11-26 20:22:55,192 - openevolve.process_parallel - INFO - Metrics: runs_successfully=0.0000, combined_score=0.0000, error=invalid syntax (tmpgufz9623.py, line 39)
+2026-11-26 20:26:09,675 - openevolve.process_parallel - INFO - Performing migration at iteration 20
+2026-11-26 20:26:09,675 - openevolve.database - INFO - Island Status:
+2026-11-26 20:26:09,675 - openevolve.database - INFO -  * Island 0: 17 programs, best=1.4994, avg=1.2027, diversity=46.40, gen=20 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:26:09,676 - openevolve.process_parallel - INFO - Iteration 20: Program b5924b5e-8dc3-4d69-8a09-b250536c6a2a (parent: 84b91a98-d7a5-4749-be87-7918968480c8) completed in 194.50s | tokens: 7076 (prompt: 5051, completion: 2025)
+2026-11-26 20:26:09,676 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9958, combined_score=1.4979, reliability_score=1.0000
+2026-11-26 20:26:09,676 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 20
+2026-11-26 20:26:09,677 - openevolve.database - INFO - Island Status:
+2026-11-26 20:26:09,677 - openevolve.database - INFO -  * Island 0: 17 programs, best=1.4994, avg=1.2027, diversity=46.40, gen=20 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:26:09,745 - openevolve.database - INFO - Saved database with 17 programs to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_20
+2026-11-26 20:26:09,747 - openevolve.controller - INFO - Saved best program at checkpoint 20 with metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9993, combined_score=1.4994, reliability_score=1.0000
+2026-11-26 20:26:09,747 - openevolve.controller - INFO - Saved checkpoint at iteration 20 to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_20
+2026-11-26 20:29:43,700 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 3, 'diversity': 5}
+2026-11-26 20:29:43,701 - openevolve.process_parallel - INFO - Performing migration at iteration 21
+2026-11-26 20:29:43,701 - openevolve.database - INFO - Island Status:
+2026-11-26 20:29:43,701 - openevolve.database - INFO -  * Island 0: 18 programs, best=1.4994, avg=1.2106, diversity=46.40, gen=21 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:29:43,702 - openevolve.process_parallel - INFO - Iteration 21: Program b4ab847b-d1a0-4ac8-91c4-5718d45d1114 (parent: 7b3c50e9-bebe-4e67-ad20-6df952bd02a9) completed in 214.01s | tokens: 7593 (prompt: 5432, completion: 2161)
+2026-11-26 20:29:43,702 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9827, distance_score=0.6815, combined_score=1.3437, reliability_score=1.0000
+2026-11-26 20:32:50,666 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 9, 'diversity': 3} (fitness: 0.000 -> 1.491)
+2026-11-26 20:32:50,678 - openevolve.process_parallel - INFO - Performing migration at iteration 22
+2026-11-26 20:32:50,679 - openevolve.database - INFO - Island Status:
+2026-11-26 20:32:50,679 - openevolve.database - INFO -  * Island 0: 18 programs, best=1.4994, avg=1.2934, diversity=49.33, gen=22 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:32:50,679 - openevolve.process_parallel - INFO - Iteration 22: Program 6f45523e-7136-4350-9492-fb3ff7789322 (parent: 84b91a98-d7a5-4749-be87-7918968480c8) completed in 186.97s | tokens: 7502 (prompt: 5657, completion: 1845)
+2026-11-26 20:32:50,679 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9992, distance_score=0.9808, combined_score=1.4908, reliability_score=1.0000
+2026-11-26 20:35:47,104 - openevolve.process_parallel - INFO - Performing migration at iteration 23
+2026-11-26 20:35:47,104 - openevolve.database - INFO - Island Status:
+2026-11-26 20:35:47,104 - openevolve.database - INFO -  * Island 0: 19 programs, best=1.4994, avg=1.3042, diversity=49.33, gen=23 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:35:47,105 - openevolve.process_parallel - INFO - Iteration 23: Program fde666b5-e341-48ee-9f25-9d108aaa96a2 (parent: fc81328c-fa6e-4478-9b64-ed3e644b488f) completed in 176.41s | tokens: 7401 (prompt: 5662, completion: 1739)
+2026-11-26 20:35:47,105 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9980, combined_score=1.4989, reliability_score=1.0000
+2026-11-26 20:37:47,778 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 9, 'diversity': 3} (fitness: 1.491 -> 1.498)
+2026-11-26 20:37:47,779 - openevolve.process_parallel - INFO - Performing migration at iteration 24
+2026-11-26 20:37:47,779 - openevolve.database - INFO - Island Status:
+2026-11-26 20:37:47,779 - openevolve.database - INFO -  * Island 0: 19 programs, best=1.4994, avg=1.3046, diversity=49.33, gen=24 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:37:47,779 - openevolve.process_parallel - INFO - Iteration 24: Program 8fd3ada0-99f5-4609-950b-3350317ff602 (parent: b5924b5e-8dc3-4d69-8a09-b250536c6a2a) completed in 120.67s | tokens: 6392 (prompt: 5074, completion: 1318)
+2026-11-26 20:37:47,779 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9969, combined_score=1.4984, reliability_score=1.0000
+2026-11-26 20:44:41,278 - openevolve.process_parallel - INFO - Performing migration at iteration 25
+2026-11-26 20:44:41,278 - openevolve.database - INFO - Island Status:
+2026-11-26 20:44:41,278 - openevolve.database - INFO -  * Island 0: 20 programs, best=1.4994, avg=1.3143, diversity=49.33, gen=25 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:44:41,278 - openevolve.process_parallel - INFO - Iteration 25: Program b2bf01e3-6630-494e-8cfd-b4dd254a2a79 (parent: 84b91a98-d7a5-4749-be87-7918968480c8) completed in 413.49s | tokens: 9456 (prompt: 5551, completion: 3905)
+2026-11-26 20:44:41,278 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9966, combined_score=1.4982, reliability_score=1.0000
+2026-11-26 20:49:18,286 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 8, 'diversity': 3}
+2026-11-26 20:49:18,313 - openevolve.process_parallel - INFO - Performing migration at iteration 26
+2026-11-26 20:49:18,313 - openevolve.database - INFO - Island Status:
+2026-11-26 20:49:18,313 - openevolve.database - INFO -  * Island 0: 21 programs, best=1.4994, avg=1.3164, diversity=49.33, gen=26 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:49:18,314 - openevolve.process_parallel - INFO - Iteration 26: Program bbe738cc-0c11-497a-8b6a-3b3a8f602eec (parent: dca6b447-7cf2-4de1-bac6-f02d0cf636ee) completed in 277.01s | tokens: 8105 (prompt: 5394, completion: 2711)
+2026-11-26 20:49:18,314 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9893, distance_score=0.7045, combined_score=1.3590, reliability_score=1.0000
+2026-11-26 20:51:45,657 - openevolve.process_parallel - WARNING - Iteration 27 error [diff]: None of the 1 SEARCH block(s) matched the parent program | tokens: 6952 (prompt: 5420, completion: 1532)
+2026-11-26 20:56:23,644 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 9, 'diversity': 3} (fitness: 1.498 -> 1.499)
+2026-11-26 20:56:23,646 - openevolve.process_parallel - INFO - Performing migration at iteration 28
+2026-11-26 20:56:23,646 - openevolve.database - INFO - Island Status:
+2026-11-26 20:56:23,646 - openevolve.database - INFO -  * Island 0: 21 programs, best=1.4994, avg=1.3164, diversity=57.53, gen=27 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:56:23,646 - openevolve.process_parallel - INFO - Iteration 28: Program 06e8c2c0-93ee-4be1-9a01-eb6d5ce08181 (parent: 61edc12f-cd16-4339-9f72-45d4710ce166) completed in 277.98s | tokens: 7894 (prompt: 5077, completion: 2817)
+2026-11-26 20:56:23,647 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9975, combined_score=1.4986, reliability_score=1.0000
+2026-11-26 20:58:07,757 - openevolve.process_parallel - INFO - Performing migration at iteration 29
+2026-11-26 20:58:07,758 - openevolve.database - INFO - Island Status:
+2026-11-26 20:58:07,759 - openevolve.database - INFO -  * Island 0: 22 programs, best=1.4994, avg=1.3247, diversity=57.53, gen=28 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:58:07,759 - openevolve.process_parallel - INFO - Iteration 29: Program 50d00bbe-f3bb-4388-a8ea-850afe0782e4 (parent: b5924b5e-8dc3-4d69-8a09-b250536c6a2a) completed in 104.08s | tokens: 6738 (prompt: 5687, completion: 1051)
+2026-11-26 20:58:07,759 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9989, combined_score=1.4993, reliability_score=1.0000
+2026-11-26 20:59:55,919 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 9, 'diversity': 3} (fitness: 1.499 -> 1.499)
+2026-11-26 20:59:55,920 - openevolve.process_parallel - INFO - Performing migration at iteration 30
+2026-11-26 20:59:55,920 - openevolve.database - INFO - Island Status:
+2026-11-26 20:59:55,921 - openevolve.database - INFO -  * Island 0: 22 programs, best=1.4994, avg=1.3248, diversity=49.07, gen=29 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:59:55,921 - openevolve.process_parallel - INFO - Iteration 30: Program aa33a953-ef0d-47ac-93f5-d7a82a6564a7 (parent: b2bf01e3-6630-494e-8cfd-b4dd254a2a79) completed in 108.20s | tokens: 6770 (prompt: 5689, completion: 1081)
+2026-11-26 20:59:55,921 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9983, combined_score=1.4990, reliability_score=1.0000
+2026-11-26 20:59:55,921 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 30
+2026-11-26 20:59:55,921 - openevolve.database - INFO - Island Status:
+2026-11-26 20:59:55,921 - openevolve.database - INFO -  * Island 0: 22 programs, best=1.4994, avg=1.3248, diversity=49.07, gen=29 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 20:59:55,985 - openevolve.database - INFO - Saved database with 22 programs to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_30
+2026-11-26 20:59:55,987 - openevolve.controller - INFO - Saved best program at checkpoint 30 with metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9993, combined_score=1.4994, reliability_score=1.0000
+2026-11-26 20:59:55,988 - openevolve.controller - INFO - Saved checkpoint at iteration 30 to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_30
+2026-11-26 21:02:59,001 - openevolve.process_parallel - WARNING - Iteration 31 error [diff]: None of the 1 SEARCH block(s) matched the parent program | tokens: 6842 (prompt: 4878, completion: 1964)
+2026-11-26 21:07:49,237 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 9, 'diversity': 4} (fitness: 1.499 -> 1.499)
+2026-11-26 21:07:49,240 - openevolve.process_parallel - INFO - Performing migration at iteration 32
+2026-11-26 21:07:49,241 - openevolve.database - INFO - Island Status:
+2026-11-26 21:07:49,242 - openevolve.database - INFO -  * Island 0: 22 programs, best=1.4994, avg=1.3248, diversity=49.07, gen=30 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:07:49,242 - openevolve.process_parallel - INFO - Iteration 32: Program b35a096f-95af-4d43-b06d-20657f58c254 (parent: ef6ac021-07fb-4821-8634-d257aa9fd72b) completed in 290.24s | tokens: 8291 (prompt: 5473, completion: 2818)
+2026-11-26 21:07:49,242 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9986, combined_score=1.4991, reliability_score=1.0000
+2026-11-26 21:09:01,685 - openevolve.process_parallel - INFO - Performing migration at iteration 33
+2026-11-26 21:09:01,685 - openevolve.database - INFO - Island Status:
+2026-11-26 21:09:01,685 - openevolve.database - INFO -  * Island 0: 23 programs, best=1.4994, avg=1.3316, diversity=49.07, gen=31 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:09:01,685 - openevolve.process_parallel - INFO - Iteration 33: Program 9d5e0d28-13fc-46c6-807c-7ff551cbf282 (parent: 61edc12f-cd16-4339-9f72-45d4710ce166) completed in 72.44s | tokens: 6230 (prompt: 5487, completion: 743)
+2026-11-26 21:09:01,685 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9942, distance_score=0.9692, combined_score=1.4818, reliability_score=1.0000
+2026-11-26 21:10:54,839 - openevolve.process_parallel - INFO - Performing migration at iteration 34
+2026-11-26 21:10:54,839 - openevolve.database - INFO - Island Status:
+2026-11-26 21:10:54,863 - openevolve.database - INFO -  * Island 0: 24 programs, best=1.4994, avg=1.3386, diversity=49.07, gen=32 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:10:54,863 - openevolve.process_parallel - INFO - Iteration 34: Program 3e085c4d-26a6-4e5a-ab30-c600eca48364 (parent: ddffa25c-a820-4cf3-b416-cbf28b6d1e62) completed in 113.15s | tokens: 6136 (prompt: 4873, completion: 1263)
+2026-11-26 21:10:54,864 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9991, combined_score=1.4994, reliability_score=1.0000
+2026-11-26 21:12:16,576 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 4, 'diversity': 5}
+2026-11-26 21:12:16,578 - openevolve.process_parallel - INFO - Performing migration at iteration 35
+2026-11-26 21:12:16,578 - openevolve.database - INFO - Island Status:
+2026-11-26 21:12:16,578 - openevolve.database - INFO -  * Island 0: 25 programs, best=1.4994, avg=1.2948, diversity=49.07, gen=33 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:12:16,578 - openevolve.process_parallel - INFO - Iteration 35: Program f3b73893-a9cf-473d-8d76-df16af2ac3e4 (parent: 279994f1-a0e4-447d-a278-6bca87fb61ea) completed in 81.74s | tokens: 5584 (prompt: 4657, completion: 927)
+2026-11-26 21:12:16,578 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.3834, distance_score=0.1878, combined_score=0.2441
+2026-11-26 21:13:35,234 - openevolve.process_parallel - INFO - Performing migration at iteration 36
+2026-11-26 21:13:35,234 - openevolve.database - INFO - Island Status:
+2026-11-26 21:13:35,234 - openevolve.database - INFO -  * Island 0: 26 programs, best=1.4994, avg=1.3026, diversity=49.07, gen=34 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:13:35,234 - openevolve.process_parallel - INFO - Iteration 36: Program cf2d86c1-60e5-41d6-8244-90dfbf37b04d (parent: fc81328c-fa6e-4478-9b64-ed3e644b488f) completed in 78.65s | tokens: 6304 (prompt: 5490, completion: 814)
+2026-11-26 21:13:35,235 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9982, combined_score=1.4990, reliability_score=1.0000
+2026-11-26 21:17:04,058 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 4, 'diversity': 4} (fitness: 0.985 -> 1.363)
+2026-11-26 21:17:04,060 - openevolve.process_parallel - INFO - Performing migration at iteration 37
+2026-11-26 21:17:04,060 - openevolve.database - INFO - Island Status:
+2026-11-26 21:17:04,060 - openevolve.database - INFO -  * Island 0: 26 programs, best=1.4994, avg=1.3172, diversity=49.07, gen=35 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:17:04,060 - openevolve.process_parallel - INFO - Iteration 37: Program 9a02d65f-b457-49d7-befc-3514162ba6d0 (parent: b4ab847b-d1a0-4ac8-91c4-5718d45d1114) completed in 208.83s | tokens: 7484 (prompt: 5390, completion: 2094)
+2026-11-26 21:17:04,060 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9900, distance_score=0.7133, combined_score=1.3634, reliability_score=1.0000
+2026-11-26 21:20:24,961 - openevolve.process_parallel - WARNING - Iteration 38 error [diff]: None of the 1 SEARCH block(s) matched the parent program | tokens: 7470 (prompt: 5471, completion: 1999)
+2026-11-26 21:22:49,486 - openevolve.process_parallel - INFO - Performing migration at iteration 39
+2026-11-26 21:22:49,486 - openevolve.database - INFO - Island Status:
+2026-11-26 21:22:49,486 - openevolve.database - INFO -  * Island 0: 27 programs, best=1.4994, avg=1.3239, diversity=56.73, gen=36 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:22:49,486 - openevolve.process_parallel - INFO - Iteration 39: Program 03db17db-1d53-415a-8e97-f4d2070989c6 (parent: 2ec2c3df-ab01-4ceb-a3cf-0bdf2880a858) completed in 144.52s | tokens: 6974 (prompt: 5483, completion: 1491)
+2026-11-26 21:22:49,486 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9977, combined_score=1.4987, reliability_score=1.0000
+2026-11-26 21:23:41,363 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 9, 'diversity': 3} (fitness: 1.499 -> 1.499)
+2026-11-26 21:23:41,366 - openevolve.process_parallel - INFO - Performing migration at iteration 40
+2026-11-26 21:23:41,367 - openevolve.database - INFO - Island Status:
+2026-11-26 21:23:41,367 - openevolve.database - INFO -  * Island 0: 27 programs, best=1.4994, avg=1.3240, diversity=56.73, gen=37 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:23:41,367 - openevolve.process_parallel - INFO - Iteration 40: Program f554bdc7-b94d-40ea-a1e9-069111aecd87 (parent: 3e085c4d-26a6-4e5a-ab30-c600eca48364) completed in 51.87s | tokens: 5444 (prompt: 4882, completion: 562)
+2026-11-26 21:23:41,367 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9992, combined_score=1.4994, reliability_score=1.0000
+2026-11-26 21:23:41,368 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 40
+2026-11-26 21:23:41,368 - openevolve.database - INFO - Island Status:
+2026-11-26 21:23:41,368 - openevolve.database - INFO -  * Island 0: 27 programs, best=1.4994, avg=1.3240, diversity=56.73, gen=37 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:23:41,446 - openevolve.database - INFO - Saved database with 27 programs to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_40
+2026-11-26 21:23:41,449 - openevolve.controller - INFO - Saved best program at checkpoint 40 with metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9993, combined_score=1.4994, reliability_score=1.0000
+2026-11-26 21:23:41,449 - openevolve.controller - INFO - Saved checkpoint at iteration 40 to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_40
+2026-11-26 21:25:13,510 - openevolve.process_parallel - INFO - Performing migration at iteration 41
+2026-11-26 21:25:13,510 - openevolve.database - INFO - Island Status:
+2026-11-26 21:25:13,511 - openevolve.database - INFO -  * Island 0: 28 programs, best=1.4994, avg=1.3254, diversity=56.73, gen=38 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:25:13,511 - openevolve.process_parallel - INFO - Iteration 41: Program cd6cc3a1-a75e-4f4c-8856-dc29832b5ec6 (parent: 3e085c4d-26a6-4e5a-ab30-c600eca48364) completed in 92.15s | tokens: 6499 (prompt: 5493, completion: 1006)
+2026-11-26 21:25:13,511 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9900, distance_score=0.7136, combined_score=1.3636, reliability_score=1.0000
+2026-11-26 21:28:02,351 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 9, 'diversity': 4} (fitness: 1.499 -> 1.499)
+2026-11-26 21:28:02,352 - openevolve.process_parallel - INFO - Performing migration at iteration 42
+2026-11-26 21:28:02,352 - openevolve.database - INFO - Island Status:
+2026-11-26 21:28:02,352 - openevolve.database - INFO -  * Island 0: 28 programs, best=1.4994, avg=1.3254, diversity=37.87, gen=39 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:28:02,352 - openevolve.process_parallel - INFO - Iteration 42: Program 161115a4-7471-4cdd-ab85-75c42f888f29 (parent: 03db17db-1d53-415a-8e97-f4d2070989c6) completed in 168.83s | tokens: 7244 (prompt: 5526, completion: 1718)
+2026-11-26 21:28:02,352 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9989, combined_score=1.4993, reliability_score=1.0000
+2026-11-26 21:29:27,205 - openevolve.process_parallel - INFO - Performing migration at iteration 43
+2026-11-26 21:29:27,205 - openevolve.database - INFO - Island Status:
+2026-11-26 21:29:27,206 - openevolve.database - INFO -  * Island 0: 29 programs, best=1.4994, avg=1.2797, diversity=37.87, gen=40 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:29:27,206 - openevolve.process_parallel - INFO - Iteration 43: Program be8a0545-100f-469d-9148-c01c5a007712 (parent: 9474bc8f-58d5-4b0d-a2ab-dbaaf5f0ea91) completed in 84.86s | tokens: 6178 (prompt: 5338, completion: 840)
+2026-11-26 21:29:27,206 - openevolve.process_parallel - INFO - Metrics: runs_successfully=0.0000, combined_score=0.0000, error=name 'value' is not defined
+2026-11-26 21:30:40,588 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 7, 'diversity': 3}
+2026-11-26 21:30:40,608 - openevolve.process_parallel - INFO - Performing migration at iteration 44
+2026-11-26 21:30:40,608 - openevolve.database - INFO - Island Status:
+2026-11-26 21:30:40,608 - openevolve.database - INFO -  * Island 0: 30 programs, best=1.4994, avg=1.2870, diversity=12.50, gen=41 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:30:40,608 - openevolve.process_parallel - INFO - Iteration 44: Program 1f435723-2a8c-47eb-976d-03629c24130f (parent: 930a940e-b170-409b-bd6f-d86e0e15b9d8) completed in 73.38s | tokens: 6277 (prompt: 5520, completion: 757)
+2026-11-26 21:30:40,609 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9981, combined_score=1.4989, reliability_score=1.0000
+2026-11-26 21:33:58,862 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 1, 'diversity': 6}
+2026-11-26 21:33:58,863 - openevolve.process_parallel - INFO - Performing migration at iteration 45
+2026-11-26 21:33:58,863 - openevolve.database - INFO - Island Status:
+2026-11-26 21:33:58,863 - openevolve.database - INFO -  * Island 0: 31 programs, best=1.4994, avg=1.2616, diversity=12.50, gen=42 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:33:58,864 - openevolve.process_parallel - INFO - Iteration 45: Program 783adbeb-e72d-4377-b736-5fc03ab6b2db (parent: ba6173e0-c65f-4492-924f-a1d8728a5108) completed in 198.27s | tokens: 7209 (prompt: 5161, completion: 2048)
+2026-11-26 21:33:58,864 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9103, distance_score=0.2004, combined_score=0.5011
+2026-11-26 21:37:49,817 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 7, 'diversity': 4}
+2026-11-26 21:37:49,838 - openevolve.process_parallel - INFO - Performing migration at iteration 46
+2026-11-26 21:37:49,838 - openevolve.database - INFO - Island Status:
+2026-11-26 21:37:49,839 - openevolve.database - INFO -  * Island 0: 32 programs, best=1.4994, avg=1.2690, diversity=12.50, gen=43 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:37:49,839 - openevolve.process_parallel - INFO - Iteration 46: Program bc013d69-af88-4069-96a3-197cde4da8aa (parent: 84b91a98-d7a5-4749-be87-7918968480c8) completed in 230.96s | tokens: 7800 (prompt: 5544, completion: 2256)
+2026-11-26 21:37:49,839 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9960, combined_score=1.4979, reliability_score=1.0000
+2026-11-26 21:40:46,318 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 7, 'diversity': 5}
+2026-11-26 21:40:46,320 - openevolve.process_parallel - INFO - Performing migration at iteration 47
+2026-11-26 21:40:46,320 - openevolve.database - INFO - Island Status:
+2026-11-26 21:40:46,320 - openevolve.database - INFO -  * Island 0: 33 programs, best=1.4994, avg=1.2760, diversity=12.50, gen=44 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:40:46,321 - openevolve.process_parallel - INFO - Iteration 47: Program 28e89393-88c7-4731-9f1c-4a609f66c51b (parent: 1f435723-2a8c-47eb-976d-03629c24130f) completed in 176.50s | tokens: 7281 (prompt: 5513, completion: 1768)
+2026-11-26 21:40:46,321 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9991, combined_score=1.4993, reliability_score=1.0000
+2026-11-26 21:45:42,455 - openevolve.process_parallel - INFO - Performing migration at iteration 48
+2026-11-26 21:45:42,455 - openevolve.database - INFO - Island Status:
+2026-11-26 21:45:42,456 - openevolve.database - INFO -  * Island 0: 34 programs, best=1.4994, avg=1.2825, diversity=12.50, gen=45 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:45:42,456 - openevolve.process_parallel - INFO - Iteration 48: Program c9f36229-6aa2-44cc-8f36-5b0633db13aa (parent: fde666b5-e341-48ee-9f25-9d108aaa96a2) completed in 296.11s | tokens: 8377 (prompt: 5519, completion: 2858)
+2026-11-26 21:45:42,456 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9980, combined_score=1.4989, reliability_score=1.0000
+2026-11-26 21:46:39,326 - openevolve.process_parallel - INFO - Performing migration at iteration 49
+2026-11-26 21:46:39,326 - openevolve.database - INFO - Island Status:
+2026-11-26 21:46:39,326 - openevolve.database - INFO -  * Island 0: 35 programs, best=1.4994, avg=1.2887, diversity=12.50, gen=46 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:46:39,326 - openevolve.process_parallel - INFO - Iteration 49: Program 6bdc0361-895c-476c-b09e-d601237decce (parent: ef6ac021-07fb-4821-8634-d257aa9fd72b) completed in 56.89s | tokens: 6089 (prompt: 5514, completion: 575)
+2026-11-26 21:46:39,326 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9980, combined_score=1.4989, reliability_score=1.0000
+2026-11-26 21:49:27,420 - openevolve.process_parallel - WARNING - Iteration 50 error [diff]: None of the 1 SEARCH block(s) matched the parent program | tokens: 7193 (prompt: 5503, completion: 1690)
+2026-11-26 21:52:14,689 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 8, 'diversity': 3} (fitness: 1.359 -> 1.497)
+2026-11-26 21:52:14,690 - openevolve.process_parallel - INFO - Performing migration at iteration 51
+2026-11-26 21:52:14,691 - openevolve.database - INFO - Island Status:
+2026-11-26 21:52:14,691 - openevolve.database - INFO -  * Island 0: 35 programs, best=1.4994, avg=1.2927, diversity=12.58, gen=47 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:52:14,691 - openevolve.process_parallel - INFO - Iteration 51: Program 19d6f035-e692-4eb9-9041-34317920814f (parent: c9f36229-6aa2-44cc-8f36-5b0633db13aa) completed in 167.26s | tokens: 7195 (prompt: 5520, completion: 1675)
+2026-11-26 21:52:14,691 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9996, distance_score=0.9944, combined_score=1.4972, reliability_score=1.0000
+2026-11-26 21:56:35,411 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 7, 'diversity': 3} (fitness: 1.499 -> 1.499)
+2026-11-26 21:56:35,427 - openevolve.process_parallel - INFO - Performing migration at iteration 52
+2026-11-26 21:56:35,427 - openevolve.database - INFO - Island Status:
+2026-11-26 21:56:35,427 - openevolve.database - INFO -  * Island 0: 35 programs, best=1.4994, avg=1.2927, diversity=12.58, gen=48 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:56:35,428 - openevolve.process_parallel - INFO - Iteration 52: Program d6ea1295-9d4f-418b-a48a-d18f9b75dc08 (parent: 17f90fd9-acce-4f79-ba71-55f10106938b) completed in 260.72s | tokens: 8037 (prompt: 5498, completion: 2539)
+2026-11-26 21:56:35,428 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9981, combined_score=1.4989, reliability_score=1.0000
+2026-11-26 21:58:55,851 - openevolve.process_parallel - INFO - Performing migration at iteration 53
+2026-11-26 21:58:55,851 - openevolve.database - INFO - Island Status:
+2026-11-26 21:58:55,851 - openevolve.database - INFO -  * Island 0: 36 programs, best=1.4994, avg=1.2984, diversity=12.58, gen=49 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 21:58:55,852 - openevolve.process_parallel - INFO - Iteration 53: Program 978b493e-a47c-4e48-be1f-6bad082db06a (parent: cf2d86c1-60e5-41d6-8244-90dfbf37b04d) completed in 140.43s | tokens: 6874 (prompt: 5442, completion: 1432)
+2026-11-26 21:58:55,852 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9979, combined_score=1.4988, reliability_score=1.0000
+2026-11-26 22:05:54,264 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 7, 'diversity': 3} (fitness: 1.499 -> 1.499)
+2026-11-26 22:05:54,292 - openevolve.process_parallel - INFO - Performing migration at iteration 54
+2026-11-26 22:05:54,292 - openevolve.database - INFO - Island Status:
+2026-11-26 22:05:54,293 - openevolve.database - INFO -  * Island 0: 36 programs, best=1.4994, avg=1.2984, diversity=12.58, gen=50 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 22:05:54,293 - openevolve.process_parallel - INFO - Iteration 54: Program a966af17-3ab9-485a-8694-545b4ada33b4 (parent: d6ea1295-9d4f-418b-a48a-d18f9b75dc08) completed in 418.41s | tokens: 9448 (prompt: 5527, completion: 3921)
+2026-11-26 22:05:54,293 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9987, combined_score=1.4992, reliability_score=1.0000
+2026-11-26 22:07:25,884 - openevolve.process_parallel - WARNING - Iteration 55 error [diff]: None of the 1 SEARCH block(s) matched the parent program | tokens: 6378 (prompt: 5424, completion: 954)
+2026-11-26 22:08:20,309 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 8, 'diversity': 3} (fitness: 1.497 -> 1.499)
+2026-11-26 22:08:20,310 - openevolve.process_parallel - INFO - Performing migration at iteration 56
+2026-11-26 22:08:20,311 - openevolve.database - INFO - Island Status:
+2026-11-26 22:08:20,311 - openevolve.database - INFO -  * Island 0: 36 programs, best=1.4994, avg=1.2985, diversity=37.87, gen=51 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 22:08:20,311 - openevolve.process_parallel - INFO - Iteration 56: Program dc75b51b-6fb3-499c-b24b-a809e4897d88 (parent: f554bdc7-b94d-40ea-a1e9-069111aecd87) completed in 54.43s | tokens: 6060 (prompt: 5514, completion: 546)
+2026-11-26 22:08:20,311 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9990, combined_score=1.4993, reliability_score=1.0000
+2026-11-26 22:11:38,052 - openevolve.process_parallel - INFO - Performing migration at iteration 57
+2026-11-26 22:11:38,052 - openevolve.database - INFO - Island Status:
+2026-11-26 22:11:38,052 - openevolve.database - INFO -  * Island 0: 37 programs, best=1.4994, avg=1.3039, diversity=9.40, gen=52 (best: 930a940e-b170-409b-bd6f-d86e0e15b9d8)
+2026-11-26 22:11:38,052 - openevolve.process_parallel - INFO - Iteration 57: Program 173b49ff-f541-4da6-9884-29f571b9a226 (parent: 28e89393-88c7-4731-9f1c-4a609f66c51b) completed in 197.74s | tokens: 7494 (prompt: 5528, completion: 1966)
+2026-11-26 22:11:38,053 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9978, combined_score=1.4988, reliability_score=1.0000
+2026-11-26 22:13:51,616 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 8, 'diversity': 3} (fitness: 1.499 -> 1.499)
+2026-11-26 22:13:51,622 - openevolve.database - INFO - New best program edbc2270-8d00-411f-a382-484895472cfa replaces 930a940e-b170-409b-bd6f-d86e0e15b9d8 (combined_score: 1.4994 → 1.4995, +0.0000)
+2026-11-26 22:13:51,646 - openevolve.process_parallel - INFO - Performing migration at iteration 58
+2026-11-26 22:13:51,646 - openevolve.database - INFO - Island Status:
+2026-11-26 22:13:51,646 - openevolve.database - INFO -  * Island 0: 37 programs, best=1.4995, avg=1.3039, diversity=9.40, gen=53 (best: edbc2270-8d00-411f-a382-484895472cfa)
+2026-11-26 22:13:51,646 - openevolve.process_parallel - INFO - Iteration 58: Program edbc2270-8d00-411f-a382-484895472cfa (parent: 28e89393-88c7-4731-9f1c-4a609f66c51b) completed in 133.56s | tokens: 6872 (prompt: 5513, completion: 1359)
+2026-11-26 22:13:51,646 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9993, combined_score=1.4995, reliability_score=1.0000
+2026-11-26 22:13:51,647 - openevolve.process_parallel - INFO - 🌟 New best solution found at iteration 58: edbc2270-8d00-411f-a382-484895472cfa
+2026-11-26 22:18:33,375 - openevolve.process_parallel - INFO - Performing migration at iteration 59
+2026-11-26 22:18:33,375 - openevolve.database - INFO - Island Status:
+2026-11-26 22:18:33,375 - openevolve.database - INFO -  * Island 0: 38 programs, best=1.4995, avg=1.3090, diversity=9.40, gen=54 (best: edbc2270-8d00-411f-a382-484895472cfa)
+2026-11-26 22:18:33,375 - openevolve.process_parallel - INFO - Iteration 59: Program 4effb4fb-a3dc-4db4-b560-f12494ee9e8f (parent: 6bdc0361-895c-476c-b09e-d601237decce) completed in 281.76s | tokens: 7794 (prompt: 4913, completion: 2881)
+2026-11-26 22:18:33,375 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9985, combined_score=1.4991, reliability_score=1.0000
+2026-11-26 22:20:27,940 - openevolve.process_parallel - INFO - Performing migration at iteration 60
+2026-11-26 22:20:27,940 - openevolve.database - INFO - Island Status:
+2026-11-26 22:20:27,940 - openevolve.database - INFO -  * Island 0: 39 programs, best=1.4995, avg=1.3139, diversity=9.40, gen=55 (best: edbc2270-8d00-411f-a382-484895472cfa)
+2026-11-26 22:20:27,940 - openevolve.process_parallel - INFO - Iteration 60: Program d94d43b3-c852-47d2-8013-319b81fe4bee (parent: 930a940e-b170-409b-bd6f-d86e0e15b9d8) completed in 114.56s | tokens: 6701 (prompt: 5538, completion: 1163)
+2026-11-26 22:20:27,941 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9981, combined_score=1.4989, reliability_score=1.0000
+2026-11-26 22:20:27,941 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 60
+2026-11-26 22:20:27,942 - openevolve.database - INFO - Island Status:
+2026-11-26 22:20:27,942 - openevolve.database - INFO -  * Island 0: 39 programs, best=1.4995, avg=1.3139, diversity=9.40, gen=55 (best: edbc2270-8d00-411f-a382-484895472cfa)
+2026-11-26 22:20:28,003 - openevolve.database - INFO - Saved database with 39 programs to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_60
+2026-11-26 22:20:28,004 - openevolve.controller - INFO - Saved best program at checkpoint 60 with metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9993, combined_score=1.4995, reliability_score=1.0000
+2026-11-26 22:20:28,004 - openevolve.controller - INFO - Saved checkpoint at iteration 60 to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_60
+2026-11-26 22:24:40,736 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 8, 'diversity': 3} (fitness: 1.499 -> 1.499)
+2026-11-26 22:24:40,736 - openevolve.database - INFO - New best program e4943540-c63c-4810-8fb5-e2aa2fa31229 replaces edbc2270-8d00-411f-a382-484895472cfa (combined_score: 1.4995 → 1.4995, +0.0000)
+2026-11-26 22:24:40,736 - openevolve.database - INFO - Cleaned up 1 stale island best program references
+2026-11-26 22:24:40,737 - openevolve.process_parallel - INFO - Performing migration at iteration 61
+2026-11-26 22:24:40,738 - openevolve.database - INFO - Island Status:
+2026-11-26 22:24:40,738 - openevolve.database - INFO -  * Island 0: 39 programs, best=1.4995, avg=1.3139, diversity=9.40, gen=56 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 22:24:40,738 - openevolve.process_parallel - INFO - Iteration 61: Program e4943540-c63c-4810-8fb5-e2aa2fa31229 (parent: 978b493e-a47c-4e48-be1f-6bad082db06a) completed in 252.81s | tokens: 8012 (prompt: 5537, completion: 2475)
+2026-11-26 22:24:40,738 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9993, combined_score=1.4995, reliability_score=1.0000
+2026-11-26 22:24:40,738 - openevolve.process_parallel - INFO - 🌟 New best solution found at iteration 61: e4943540-c63c-4810-8fb5-e2aa2fa31229
+2026-11-26 22:26:08,871 - openevolve.process_parallel - INFO - Performing migration at iteration 62
+2026-11-26 22:26:08,871 - openevolve.database - INFO - Island Status:
+2026-11-26 22:26:08,872 - openevolve.database - INFO -  * Island 0: 40 programs, best=1.4995, avg=1.3185, diversity=4.27, gen=57 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 22:26:08,872 - openevolve.process_parallel - INFO - Iteration 62: Program 0724750d-957f-4a07-95dc-7aabc2d6f2ee (parent: fde666b5-e341-48ee-9f25-9d108aaa96a2) completed in 88.12s | tokens: 6437 (prompt: 5537, completion: 900)
+2026-11-26 22:26:08,872 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9990, combined_score=1.4993, reliability_score=1.0000
+2026-11-26 22:28:21,651 - openevolve.process_parallel - INFO - Performing migration at iteration 63
+2026-11-26 22:28:21,652 - openevolve.database - INFO - Island Status:
+2026-11-26 22:28:21,652 - openevolve.database - INFO -  * Island 0: 41 programs, best=1.4995, avg=1.3196, diversity=1.30, gen=58 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 22:28:21,652 - openevolve.process_parallel - INFO - Iteration 63: Program 0c28846c-1905-4e90-b8df-92807dfafb6c (parent: d94d43b3-c852-47d2-8013-319b81fe4bee) completed in 132.79s | tokens: 6837 (prompt: 5488, completion: 1349)
+2026-11-26 22:28:21,652 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9900, distance_score=0.7142, combined_score=1.3639, reliability_score=1.0000
+2026-11-26 22:29:30,689 - openevolve.process_parallel - INFO - Performing migration at iteration 64
+2026-11-26 22:29:30,689 - openevolve.database - INFO - Island Status:
+2026-11-26 22:29:30,689 - openevolve.database - INFO -  * Island 0: 42 programs, best=1.4995, avg=1.3239, diversity=1.30, gen=59 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 22:29:30,689 - openevolve.process_parallel - INFO - Iteration 64: Program cc6228b6-7123-4650-b66c-a03dca382b3c (parent: 4effb4fb-a3dc-4db4-b560-f12494ee9e8f) completed in 69.02s | tokens: 6192 (prompt: 5489, completion: 703)
+2026-11-26 22:29:30,689 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9988, combined_score=1.4992, reliability_score=1.0000
+2026-11-26 22:30:59,729 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 7, 'diversity': 4} (fitness: 1.498 -> 1.499)
+2026-11-26 22:30:59,731 - openevolve.process_parallel - INFO - Performing migration at iteration 65
+2026-11-26 22:30:59,732 - openevolve.database - INFO - Island Status:
+2026-11-26 22:30:59,732 - openevolve.database - INFO -  * Island 0: 42 programs, best=1.4995, avg=1.3239, diversity=1.30, gen=60 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 22:30:59,732 - openevolve.process_parallel - INFO - Iteration 65: Program fbfb44e0-71a7-4b97-938b-1442249f4c72 (parent: 978b493e-a47c-4e48-be1f-6bad082db06a) completed in 89.01s | tokens: 6386 (prompt: 5477, completion: 909)
+2026-11-26 22:30:59,733 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9981, combined_score=1.4989, reliability_score=1.0000
+2026-11-26 22:33:26,841 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 7, 'diversity': 3} (fitness: 1.499 -> 1.499)
+2026-11-26 22:33:26,843 - openevolve.process_parallel - INFO - Performing migration at iteration 66
+2026-11-26 22:33:26,843 - openevolve.database - INFO - Island Status:
+2026-11-26 22:33:26,843 - openevolve.database - INFO -  * Island 0: 42 programs, best=1.4995, avg=1.3239, diversity=1.30, gen=61 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 22:33:26,843 - openevolve.process_parallel - INFO - Iteration 66: Program cf794237-3f84-4a94-a07b-ff2acf05585e (parent: f554bdc7-b94d-40ea-a1e9-069111aecd87) completed in 147.14s | tokens: 6954 (prompt: 5464, completion: 1490)
+2026-11-26 22:33:26,844 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9990, combined_score=1.4993, reliability_score=1.0000
+2026-11-26 22:38:03,116 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 7, 'diversity': 3} (fitness: 1.499 -> 1.499)
+2026-11-26 22:38:03,117 - openevolve.process_parallel - INFO - Performing migration at iteration 67
+2026-11-26 22:38:03,117 - openevolve.database - INFO - Island Status:
+2026-11-26 22:38:03,118 - openevolve.database - INFO -  * Island 0: 42 programs, best=1.4995, avg=1.3239, diversity=1.30, gen=62 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 22:38:03,118 - openevolve.process_parallel - INFO - Iteration 67: Program d621ee6a-d29e-4c56-9269-97778902c5bd (parent: 3e085c4d-26a6-4e5a-ab30-c600eca48364) completed in 276.27s | tokens: 8162 (prompt: 5486, completion: 2676)
+2026-11-26 22:38:03,118 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9990, combined_score=1.4993, reliability_score=1.0000
+2026-11-26 22:39:59,217 - openevolve.process_parallel - INFO - Performing migration at iteration 68
+2026-11-26 22:39:59,217 - openevolve.database - INFO - Island Status:
+2026-11-26 22:39:59,217 - openevolve.database - INFO -  * Island 0: 43 programs, best=1.4995, avg=1.3280, diversity=1.30, gen=63 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 22:39:59,218 - openevolve.process_parallel - INFO - Iteration 68: Program 22c8c882-a79f-4b24-b458-da0e534cf470 (parent: e4943540-c63c-4810-8fb5-e2aa2fa31229) completed in 116.10s | tokens: 6690 (prompt: 5507, completion: 1183)
+2026-11-26 22:39:59,218 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9987, combined_score=1.4992, reliability_score=1.0000
+2026-11-26 22:43:04,386 - openevolve.process_parallel - INFO - Performing migration at iteration 69
+2026-11-26 22:43:04,386 - openevolve.database - INFO - Island Status:
+2026-11-26 22:43:04,386 - openevolve.database - INFO -  * Island 0: 44 programs, best=1.4995, avg=1.3319, diversity=1.30, gen=64 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 22:43:04,386 - openevolve.process_parallel - INFO - Iteration 69: Program bd59c254-76cd-4a96-b73e-29bd91879200 (parent: cc6228b6-7123-4650-b66c-a03dca382b3c) completed in 185.16s | tokens: 7205 (prompt: 5315, completion: 1890)
+2026-11-26 22:43:04,386 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9988, combined_score=1.4992, reliability_score=1.0000
+2026-11-26 22:45:02,028 - openevolve.process_parallel - INFO - Performing migration at iteration 70
+2026-11-26 22:45:02,029 - openevolve.database - INFO - Island Status:
+2026-11-26 22:45:02,029 - openevolve.database - INFO -  * Island 0: 45 programs, best=1.4995, avg=1.3356, diversity=1.30, gen=65 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 22:45:02,030 - openevolve.process_parallel - INFO - Iteration 70: Program 73498013-375b-4af1-a022-58314720a296 (parent: e4943540-c63c-4810-8fb5-e2aa2fa31229) completed in 117.65s | tokens: 7195 (prompt: 6064, completion: 1131)
+2026-11-26 22:45:02,030 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9990, combined_score=1.4993, reliability_score=1.0000
+2026-11-26 22:45:02,030 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 70
+2026-11-26 22:45:02,030 - openevolve.database - INFO - Island Status:
+2026-11-26 22:45:02,031 - openevolve.database - INFO -  * Island 0: 45 programs, best=1.4995, avg=1.3356, diversity=1.30, gen=65 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 22:45:02,086 - openevolve.database - INFO - Saved database with 45 programs to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_70
+2026-11-26 22:45:02,087 - openevolve.controller - INFO - Saved best program at checkpoint 70 with metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9993, combined_score=1.4995, reliability_score=1.0000
+2026-11-26 22:45:02,087 - openevolve.controller - INFO - Saved checkpoint at iteration 70 to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_70
+2026-11-26 22:47:18,431 - openevolve.process_parallel - INFO - Performing migration at iteration 71
+2026-11-26 22:47:18,431 - openevolve.database - INFO - Island Status:
+2026-11-26 22:47:18,431 - openevolve.database - INFO -  * Island 0: 46 programs, best=1.4995, avg=1.3392, diversity=1.25, gen=66 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 22:47:18,431 - openevolve.process_parallel - INFO - Iteration 71: Program 03e45862-002a-48ee-a52d-459839332f29 (parent: 6bdc0361-895c-476c-b09e-d601237decce) completed in 136.40s | tokens: 6855 (prompt: 5483, completion: 1372)
+2026-11-26 22:47:18,431 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9979, combined_score=1.4988, reliability_score=1.0000
+2026-11-26 22:52:27,301 - openevolve.process_parallel - INFO - Performing migration at iteration 72
+2026-11-26 22:52:27,301 - openevolve.database - INFO - Island Status:
+2026-11-26 22:52:27,301 - openevolve.database - INFO -  * Island 0: 47 programs, best=1.4995, avg=1.3426, diversity=1.60, gen=67 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 22:52:27,301 - openevolve.process_parallel - INFO - Iteration 72: Program 10c3b52c-441f-4699-9793-49286539de48 (parent: 22c8c882-a79f-4b24-b458-da0e534cf470) completed in 308.87s | tokens: 8455 (prompt: 5477, completion: 2978)
+2026-11-26 22:52:27,301 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9979, combined_score=1.4988, reliability_score=1.0000
+2026-11-26 22:55:25,734 - openevolve.process_parallel - INFO - Performing migration at iteration 73
+2026-11-26 22:55:25,735 - openevolve.database - INFO - Island Status:
+2026-11-26 22:55:25,735 - openevolve.database - INFO -  * Island 0: 48 programs, best=1.4995, avg=1.3458, diversity=1.60, gen=68 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 22:55:25,735 - openevolve.process_parallel - INFO - Iteration 73: Program 87feabc8-7bc2-43dc-b3a0-5893ef79bb8b (parent: bd59c254-76cd-4a96-b73e-29bd91879200) completed in 178.45s | tokens: 6796 (prompt: 4878, completion: 1918)
+2026-11-26 22:55:25,735 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9980, combined_score=1.4989, reliability_score=1.0000
+2026-11-26 22:59:28,775 - openevolve.process_parallel - INFO - Performing migration at iteration 74
+2026-11-26 22:59:28,775 - openevolve.database - INFO - Island Status:
+2026-11-26 22:59:28,775 - openevolve.database - INFO -  * Island 0: 49 programs, best=1.4995, avg=1.3490, diversity=1.60, gen=69 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 22:59:28,775 - openevolve.process_parallel - INFO - Iteration 74: Program 22c829e9-8145-4923-a257-092ec8d31fc0 (parent: cc6228b6-7123-4650-b66c-a03dca382b3c) completed in 243.03s | tokens: 7909 (prompt: 5489, completion: 2420)
+2026-11-26 22:59:28,775 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9987, combined_score=1.4992, reliability_score=1.0000
+2026-11-26 23:00:37,977 - openevolve.process_parallel - INFO - Performing migration at iteration 75
+2026-11-26 23:00:37,977 - openevolve.database - INFO - Island Status:
+2026-11-26 23:00:37,977 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.3520, diversity=1.48, gen=70 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:00:37,977 - openevolve.process_parallel - INFO - Iteration 75: Program 0f097128-a796-4248-830f-8271e36ead3b (parent: fc81328c-fa6e-4478-9b64-ed3e644b488f) completed in 69.19s | tokens: 6201 (prompt: 5484, completion: 717)
+2026-11-26 23:00:37,977 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9985, combined_score=1.4991, reliability_score=1.0000
+2026-11-26 23:02:52,966 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:02:52,966 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:02:52,967 - openevolve.process_parallel - INFO - Performing migration at iteration 76
+2026-11-26 23:02:52,968 - openevolve.database - INFO - Island Status:
+2026-11-26 23:02:52,968 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.3819, diversity=1.48, gen=71 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:02:52,968 - openevolve.process_parallel - INFO - Iteration 76: Program db9330db-f654-4ce5-bd3b-d58fceac23cf (parent: 50d00bbe-f3bb-4388-a8ea-850afe0782e4) completed in 134.98s | tokens: 6848 (prompt: 5485, completion: 1363)
+2026-11-26 23:02:52,968 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9991, combined_score=1.4994, reliability_score=1.0000
+2026-11-26 23:06:07,780 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:06:07,780 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:06:07,781 - openevolve.process_parallel - INFO - Performing migration at iteration 77
+2026-11-26 23:06:07,781 - openevolve.database - INFO - Island Status:
+2026-11-26 23:06:07,781 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4027, diversity=1.48, gen=72 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:06:07,782 - openevolve.process_parallel - INFO - Iteration 77: Program d539a6ce-83f4-4af3-a706-bbaa53fe3872 (parent: d94d43b3-c852-47d2-8013-319b81fe4bee) completed in 194.81s | tokens: 7427 (prompt: 5489, completion: 1938)
+2026-11-26 23:06:07,782 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9985, combined_score=1.4991, reliability_score=1.0000
+2026-11-26 23:07:51,766 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:07:51,766 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:07:51,786 - openevolve.process_parallel - INFO - Performing migration at iteration 78
+2026-11-26 23:07:51,787 - openevolve.database - INFO - Island Status:
+2026-11-26 23:07:51,787 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4099, diversity=1.48, gen=73 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:07:51,787 - openevolve.process_parallel - INFO - Iteration 78: Program f30f4bfc-e359-4665-8afc-86dc84dd5329 (parent: 0724750d-957f-4a07-95dc-7aabc2d6f2ee) completed in 103.99s | tokens: 6542 (prompt: 5490, completion: 1052)
+2026-11-26 23:07:51,787 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9986, combined_score=1.4991, reliability_score=1.0000
+2026-11-26 23:11:49,556 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:11:49,556 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:11:49,557 - openevolve.process_parallel - INFO - Performing migration at iteration 79
+2026-11-26 23:11:49,557 - openevolve.database - INFO - Island Status:
+2026-11-26 23:11:49,557 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4126, diversity=1.48, gen=74 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:11:49,557 - openevolve.process_parallel - INFO - Iteration 79: Program 53cb4cb7-e882-49a5-8388-fab99ea2340f (parent: 0724750d-957f-4a07-95dc-7aabc2d6f2ee) completed in 237.79s | tokens: 7879 (prompt: 5490, completion: 2389)
+2026-11-26 23:11:49,557 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9981, combined_score=1.4989, reliability_score=1.0000
+2026-11-26 23:14:10,703 - openevolve.database - INFO - Island 0 MAP-Elites cell replaced: {'complexity': 7, 'diversity': 4} (fitness: 1.499 -> 1.499)
+2026-11-26 23:14:10,716 - openevolve.process_parallel - INFO - Performing migration at iteration 80
+2026-11-26 23:14:10,716 - openevolve.database - INFO - Island Status:
+2026-11-26 23:14:10,716 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4127, diversity=1.48, gen=75 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:14:10,716 - openevolve.process_parallel - INFO - Iteration 80: Program 9d491d48-438d-4b65-b5b0-b03b27749a0d (parent: 0724750d-957f-4a07-95dc-7aabc2d6f2ee) completed in 141.15s | tokens: 6943 (prompt: 5483, completion: 1460)
+2026-11-26 23:14:10,716 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9989, combined_score=1.4993, reliability_score=1.0000
+2026-11-26 23:14:10,716 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 80
+2026-11-26 23:14:10,716 - openevolve.database - INFO - Island Status:
+2026-11-26 23:14:10,716 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4127, diversity=1.48, gen=75 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:14:10,753 - openevolve.database - INFO - Saved database with 50 programs to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_80
+2026-11-26 23:14:10,754 - openevolve.controller - INFO - Saved best program at checkpoint 80 with metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9993, combined_score=1.4995, reliability_score=1.0000
+2026-11-26 23:14:10,754 - openevolve.controller - INFO - Saved checkpoint at iteration 80 to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_80
+2026-11-26 23:16:54,602 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:16:54,603 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:16:54,603 - openevolve.process_parallel - INFO - Performing migration at iteration 81
+2026-11-26 23:16:54,604 - openevolve.database - INFO - Island Status:
+2026-11-26 23:16:54,604 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4127, diversity=1.63, gen=76 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:16:54,604 - openevolve.process_parallel - INFO - Iteration 81: Program 597e05e8-9dd3-4289-94e2-e18ee7eff3ce (parent: 50d00bbe-f3bb-4388-a8ea-850afe0782e4) completed in 163.90s | tokens: 7165 (prompt: 5488, completion: 1677)
+2026-11-26 23:16:54,604 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9900, distance_score=0.7143, combined_score=1.3639, reliability_score=1.0000
+2026-11-26 23:17:43,782 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:17:43,783 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:17:43,783 - openevolve.process_parallel - INFO - Performing migration at iteration 82
+2026-11-26 23:17:43,783 - openevolve.database - INFO - Island Status:
+2026-11-26 23:17:43,784 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4154, diversity=1.63, gen=77 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:17:43,784 - openevolve.process_parallel - INFO - Iteration 82: Program aa5f540d-4399-4b01-99a2-59ec1e95f156 (parent: 9d491d48-438d-4b65-b5b0-b03b27749a0d) completed in 49.17s | tokens: 5980 (prompt: 5488, completion: 492)
+2026-11-26 23:17:43,784 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9991, combined_score=1.4994, reliability_score=1.0000
+2026-11-26 23:19:51,877 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:19:51,877 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:19:51,895 - openevolve.process_parallel - INFO - Performing migration at iteration 83
+2026-11-26 23:19:51,896 - openevolve.database - INFO - Island Status:
+2026-11-26 23:19:51,896 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4160, diversity=1.63, gen=78 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:19:51,896 - openevolve.process_parallel - INFO - Iteration 83: Program ae62eac6-0357-426a-b003-a3640b861f7a (parent: 28e89393-88c7-4731-9f1c-4a609f66c51b) completed in 128.10s | tokens: 6771 (prompt: 5487, completion: 1284)
+2026-11-26 23:19:51,896 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9990, combined_score=1.4993, reliability_score=1.0000
+2026-11-26 23:22:09,603 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:22:09,603 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:22:09,610 - openevolve.process_parallel - INFO - Performing migration at iteration 84
+2026-11-26 23:22:09,610 - openevolve.database - INFO - Island Status:
+2026-11-26 23:22:09,610 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4163, diversity=1.63, gen=79 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:22:09,611 - openevolve.process_parallel - INFO - Iteration 84: Program d195848d-2da9-405a-970e-3952c562277d (parent: aa5f540d-4399-4b01-99a2-59ec1e95f156) completed in 137.69s | tokens: 6880 (prompt: 5491, completion: 1389)
+2026-11-26 23:22:09,611 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9987, combined_score=1.4992, reliability_score=1.0000
+2026-11-26 23:23:59,201 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:23:59,201 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:23:59,202 - openevolve.process_parallel - INFO - Performing migration at iteration 85
+2026-11-26 23:23:59,202 - openevolve.database - INFO - Island Status:
+2026-11-26 23:23:59,202 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4165, diversity=1.63, gen=80 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:23:59,202 - openevolve.process_parallel - INFO - Iteration 85: Program d0cd10c8-56ab-438b-80d8-630b29eb6e11 (parent: 22c829e9-8145-4923-a257-092ec8d31fc0) completed in 109.61s | tokens: 6615 (prompt: 5491, completion: 1124)
+2026-11-26 23:23:59,202 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9988, combined_score=1.4992, reliability_score=1.0000
+2026-11-26 23:25:12,900 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:25:12,900 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:25:12,901 - openevolve.process_parallel - INFO - Performing migration at iteration 86
+2026-11-26 23:25:12,901 - openevolve.database - INFO - Island Status:
+2026-11-26 23:25:12,901 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4167, diversity=1.63, gen=81 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:25:12,901 - openevolve.process_parallel - INFO - Iteration 86: Program b806f186-f534-4dd3-be2b-664eba5b263c (parent: 28e89393-88c7-4731-9f1c-4a609f66c51b) completed in 73.69s | tokens: 6279 (prompt: 5492, completion: 787)
+2026-11-26 23:25:12,901 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9990, combined_score=1.4993, reliability_score=1.0000
+2026-11-26 23:27:46,425 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:27:46,425 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:27:46,426 - openevolve.process_parallel - INFO - Performing migration at iteration 87
+2026-11-26 23:27:46,426 - openevolve.database - INFO - Island Status:
+2026-11-26 23:27:46,426 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4141, diversity=1.63, gen=82 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:27:46,426 - openevolve.process_parallel - INFO - Iteration 87: Program 3e8f1cab-56bc-45a2-bc61-6523d70c5057 (parent: bd59c254-76cd-4a96-b73e-29bd91879200) completed in 153.53s | tokens: 7048 (prompt: 5484, completion: 1564)
+2026-11-26 23:27:46,426 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9900, distance_score=0.7142, combined_score=1.3639, reliability_score=1.0000
+2026-11-26 23:29:05,767 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:29:05,768 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:29:05,769 - openevolve.process_parallel - INFO - Performing migration at iteration 88
+2026-11-26 23:29:05,769 - openevolve.database - INFO - Island Status:
+2026-11-26 23:29:05,769 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4168, diversity=1.63, gen=83 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:29:05,770 - openevolve.process_parallel - INFO - Iteration 88: Program 84de2d40-e33a-403f-bcf1-d26fb0d55f6f (parent: d621ee6a-d29e-4c56-9269-97778902c5bd) completed in 79.33s | tokens: 6308 (prompt: 5482, completion: 826)
+2026-11-26 23:29:05,770 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9989, combined_score=1.4993, reliability_score=1.0000
+2026-11-26 23:30:30,240 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:30:30,241 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:30:30,243 - openevolve.process_parallel - INFO - Performing migration at iteration 89
+2026-11-26 23:30:30,243 - openevolve.database - INFO - Island Status:
+2026-11-26 23:30:30,243 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4165, diversity=1.63, gen=84 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:30:30,243 - openevolve.process_parallel - INFO - Iteration 89: Program 2d34996c-ac6c-4130-9a1e-71473968c6e5 (parent: 22c829e9-8145-4923-a257-092ec8d31fc0) completed in 84.48s | tokens: 5857 (prompt: 4882, completion: 975)
+2026-11-26 23:30:30,243 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9955, distance_score=0.9768, combined_score=1.4861, reliability_score=1.0000
+2026-11-26 23:31:58,775 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:31:58,776 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:31:58,776 - openevolve.process_parallel - INFO - Performing migration at iteration 90
+2026-11-26 23:31:58,776 - openevolve.database - INFO - Island Status:
+2026-11-26 23:31:58,777 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4168, diversity=1.63, gen=85 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:31:58,777 - openevolve.process_parallel - INFO - Iteration 90: Program b1558e1f-758f-4d5e-98ef-253dff855d1f (parent: 22c829e9-8145-4923-a257-092ec8d31fc0) completed in 88.53s | tokens: 6455 (prompt: 5492, completion: 963)
+2026-11-26 23:31:58,777 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9993, combined_score=1.4995, reliability_score=1.0000
+2026-11-26 23:31:58,777 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 90
+2026-11-26 23:31:58,777 - openevolve.database - INFO - Island Status:
+2026-11-26 23:31:58,777 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4168, diversity=1.63, gen=85 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:31:58,854 - openevolve.database - INFO - Saved database with 50 programs to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_90
+2026-11-26 23:31:58,855 - openevolve.controller - INFO - Saved best program at checkpoint 90 with metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9993, combined_score=1.4995, reliability_score=1.0000
+2026-11-26 23:31:58,855 - openevolve.controller - INFO - Saved checkpoint at iteration 90 to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_90
+2026-11-26 23:33:20,944 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:33:20,945 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:33:20,945 - openevolve.process_parallel - INFO - Performing migration at iteration 91
+2026-11-26 23:33:20,946 - openevolve.database - INFO - Island Status:
+2026-11-26 23:33:20,946 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4168, diversity=1.38, gen=86 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:33:20,946 - openevolve.process_parallel - INFO - Iteration 91: Program 0579e35d-5c77-4108-a38d-ddcef146e185 (parent: b806f186-f534-4dd3-be2b-664eba5b263c) completed in 82.18s | tokens: 6345 (prompt: 5489, completion: 856)
+2026-11-26 23:33:20,946 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9990, combined_score=1.4993, reliability_score=1.0000
+2026-11-26 23:34:58,440 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:34:58,440 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:34:58,441 - openevolve.process_parallel - INFO - Performing migration at iteration 92
+2026-11-26 23:34:58,441 - openevolve.database - INFO - Island Status:
+2026-11-26 23:34:58,442 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4168, diversity=1.38, gen=87 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:34:58,442 - openevolve.process_parallel - INFO - Iteration 92: Program dc286588-25cd-4cac-83d1-a68c2988c713 (parent: d621ee6a-d29e-4c56-9269-97778902c5bd) completed in 97.48s | tokens: 6556 (prompt: 5559, completion: 997)
+2026-11-26 23:34:58,442 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9989, combined_score=1.4993, reliability_score=1.0000
+2026-11-26 23:36:02,511 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:36:02,511 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:36:02,512 - openevolve.process_parallel - INFO - Performing migration at iteration 93
+2026-11-26 23:36:02,512 - openevolve.database - INFO - Island Status:
+2026-11-26 23:36:02,512 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4168, diversity=1.20, gen=88 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:36:02,512 - openevolve.process_parallel - INFO - Iteration 93: Program db0d933a-fdef-4426-a982-a65dd1c6d555 (parent: 3e085c4d-26a6-4e5a-ab30-c600eca48364) completed in 64.08s | tokens: 6208 (prompt: 5560, completion: 648)
+2026-11-26 23:36:02,512 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9993, combined_score=1.4994, reliability_score=1.0000
+2026-11-26 23:37:29,403 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:37:29,403 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:37:29,404 - openevolve.process_parallel - INFO - Performing migration at iteration 94
+2026-11-26 23:37:29,404 - openevolve.database - INFO - Island Status:
+2026-11-26 23:37:29,404 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4168, diversity=1.20, gen=89 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:37:29,405 - openevolve.process_parallel - INFO - Iteration 94: Program df873e16-f7e1-4e2a-a92b-11a305ef5160 (parent: e4943540-c63c-4810-8fb5-e2aa2fa31229) completed in 86.89s | tokens: 6956 (prompt: 6143, completion: 813)
+2026-11-26 23:37:29,405 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9988, combined_score=1.4992, reliability_score=1.0000
+2026-11-26 23:38:45,487 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:38:45,487 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:38:45,488 - openevolve.process_parallel - INFO - Performing migration at iteration 95
+2026-11-26 23:38:45,488 - openevolve.database - INFO - Island Status:
+2026-11-26 23:38:45,488 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4168, diversity=4.60, gen=90 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:38:45,488 - openevolve.process_parallel - INFO - Iteration 95: Program e080d530-9bf6-4356-b08a-26d6280e239a (parent: f554bdc7-b94d-40ea-a1e9-069111aecd87) completed in 76.08s | tokens: 6204 (prompt: 5424, completion: 780)
+2026-11-26 23:38:45,489 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9991, combined_score=1.4994, reliability_score=1.0000
+2026-11-26 23:39:57,448 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:39:57,448 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:39:57,448 - openevolve.process_parallel - INFO - Performing migration at iteration 96
+2026-11-26 23:39:57,449 - openevolve.database - INFO - Island Status:
+2026-11-26 23:39:57,449 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4168, diversity=4.60, gen=91 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:39:57,449 - openevolve.process_parallel - INFO - Iteration 96: Program 33d90019-41b2-4921-8046-7d5017a6d69a (parent: db9330db-f654-4ce5-bd3b-d58fceac23cf) completed in 71.96s | tokens: 6167 (prompt: 5430, completion: 737)
+2026-11-26 23:39:57,449 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9991, combined_score=1.4994, reliability_score=1.0000
+2026-11-26 23:40:40,840 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:40:40,840 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:40:40,841 - openevolve.process_parallel - INFO - Performing migration at iteration 97
+2026-11-26 23:40:40,841 - openevolve.database - INFO - Island Status:
+2026-11-26 23:40:40,842 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4169, diversity=4.60, gen=92 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:40:40,842 - openevolve.process_parallel - INFO - Iteration 97: Program 7ced411b-7862-49b8-b941-6ca5e99ac410 (parent: 28e89393-88c7-4731-9f1c-4a609f66c51b) completed in 43.40s | tokens: 5861 (prompt: 5427, completion: 434)
+2026-11-26 23:40:40,842 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9989, combined_score=1.4993, reliability_score=1.0000
+2026-11-26 23:45:43,048 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:45:43,049 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:45:43,049 - openevolve.process_parallel - INFO - Performing migration at iteration 98
+2026-11-26 23:45:43,050 - openevolve.database - INFO - Island Status:
+2026-11-26 23:45:43,050 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4142, diversity=4.60, gen=93 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:45:43,050 - openevolve.process_parallel - INFO - Iteration 98: Program 736fd1dc-2d58-4ad0-a299-efc69a06072f (parent: 2ec2c3df-ab01-4ceb-a3cf-0bdf2880a858) completed in 302.19s | tokens: 8333 (prompt: 5403, completion: 2930)
+2026-11-26 23:45:43,050 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9900, distance_score=0.7138, combined_score=1.3637, reliability_score=1.0000
+2026-11-26 23:46:46,829 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:46:46,846 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:46:46,848 - openevolve.process_parallel - INFO - Performing migration at iteration 99
+2026-11-26 23:46:46,849 - openevolve.database - INFO - Island Status:
+2026-11-26 23:46:46,849 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4169, diversity=4.60, gen=94 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:46:46,849 - openevolve.process_parallel - INFO - Iteration 99: Program 1a9937c2-ca50-4f48-bf57-5756576a8daa (parent: b806f186-f534-4dd3-be2b-664eba5b263c) completed in 63.79s | tokens: 6088 (prompt: 5430, completion: 658)
+2026-11-26 23:46:46,849 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9988, combined_score=1.4992, reliability_score=1.0000
+2026-11-26 23:51:12,262 - openevolve.database - INFO - Population size (51) exceeds limit (50), removing 1 programs
+2026-11-26 23:51:12,262 - openevolve.database - INFO - Population size after cleanup: 50
+2026-11-26 23:51:12,263 - openevolve.process_parallel - INFO - Performing migration at iteration 100
+2026-11-26 23:51:12,264 - openevolve.database - INFO - Island Status:
+2026-11-26 23:51:12,264 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4169, diversity=4.60, gen=95 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:51:12,264 - openevolve.process_parallel - INFO - Iteration 100: Program f3dc4f4f-24dc-4a30-ba2d-72671a3d34cd (parent: aa5f540d-4399-4b01-99a2-59ec1e95f156) completed in 265.43s | tokens: 7973 (prompt: 5334, completion: 2639)
+2026-11-26 23:51:12,264 - openevolve.process_parallel - INFO - Metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9985, combined_score=1.4991, reliability_score=1.0000
+2026-11-26 23:51:12,264 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 100
+2026-11-26 23:51:12,265 - openevolve.database - INFO - Island Status:
+2026-11-26 23:51:12,265 - openevolve.database - INFO -  * Island 0: 50 programs, best=1.4995, avg=1.4169, diversity=4.60, gen=95 (best: e4943540-c63c-4810-8fb5-e2aa2fa31229)
+2026-11-26 23:51:12,321 - openevolve.database - INFO - Saved database with 50 programs to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_100
+2026-11-26 23:51:12,323 - openevolve.controller - INFO - Saved best program at checkpoint 100 with metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9993, combined_score=1.4995, reliability_score=1.0000
+2026-11-26 23:51:12,323 - openevolve.controller - INFO - Saved checkpoint at iteration 100 to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_100
+2026-11-26 23:51:12,324 - openevolve.process_parallel - INFO - ✅ Evolution completed - Maximum iterations reached
+2026-11-26 23:51:12,325 - openevolve.process_parallel - INFO - 📊 Total LLM Token Usage (100 calls): total_tokens=682952 (prompt_tokens=522707, completion_tokens=160245)
+2026-11-26 23:51:12,344 - openevolve.database - INFO - Saved database with 50 programs to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_100
+2026-11-26 23:51:12,344 - openevolve.controller - INFO - Saved best program at checkpoint 100 with metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9993, combined_score=1.4995, reliability_score=1.0000
+2026-11-26 23:51:12,344 - openevolve.controller - INFO - Saved checkpoint at iteration 100 to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\checkpoints\checkpoint_100
+2026-11-26 23:51:12,476 - openevolve.process_parallel - INFO - Stopped process pool
+2026-11-26 23:51:12,480 - openevolve.evolution_trace - INFO - Evolution tracing complete. Total traces: 95
+2026-11-26 23:51:12,480 - openevolve.evolution_trace - INFO - Improvement rate: 44.21%
+2026-11-26 23:51:12,480 - openevolve.evolution_trace - INFO - Best improvements: {'runs_successfully': 0.0, 'value_score': 0.3815530313868397, 'distance_score': 0.8386668447195731, 'combined_score': 1.1499257757373749, 'reliability_score': 0.0}
+2026-11-26 23:51:12,480 - openevolve.evolution_trace - INFO - Worst declines: {'runs_successfully': -1.0, 'value_score': -0.6823021097220883, 'distance_score': -0.7668395337557128, 'combined_score': -1.4286455109142118, 'reliability_score': 0.0}
+2026-11-26 23:51:12,480 - openevolve.controller - INFO - Evolution tracer closed
+2026-11-26 23:51:12,481 - openevolve.controller - INFO - Using tracked best program: e4943540-c63c-4810-8fb5-e2aa2fa31229
+2026-11-26 23:51:12,481 - openevolve.controller - INFO - Evolution complete. Best program has metrics: runs_successfully=1.0000, value_score=0.9997, distance_score=0.9993, combined_score=1.4995, reliability_score=1.0000
+2026-11-26 23:51:12,482 - openevolve.controller - INFO - Saved best program to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\best\best_program.py with program info to D:\Fall26\ai-discov-proj\openevolve-study\results\main\one_island_seed1\best\best_program_info.json

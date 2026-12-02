@@ -1,0 +1,78 @@
+{
+  "study": "Evaluating Island Populations in OpenEvolve",
+  "phase": "pilot",
+  "run_name": "pilot_v2_budget5",
+  "condition": "one_island",
+  "num_islands": 1,
+  "seed": 42,
+  "budget": 5,
+  "plan_status": "draft",
+  "base_config": "configs\\one_island.yaml",
+  "base_config_sha256": "846110ecee4a2c9df802b0489745ccf1e9dc502a4efe3b4d2a4d7114a87d4155",
+  "study_plan_sha256": "d64e8413d07be607fa71b76ff030e9549c92956865b8f85ec0dd085644accfb8",
+  "prompt_templates": {
+    "diff_user.txt": "6d1df89f0de9e500dffe8e866ee671c4e097d9efc1a2f501ca894d057e079c6d"
+  },
+  "task": {
+    "name": "function_minimization",
+    "initial_program": "D:\\Fall26\\ai-discov-proj\\openevolve\\examples\\function_minimization\\initial_program.py",
+    "initial_program_sha256": "9fb36fb203a1e76ab631a93db734db97c8c4642c0376a66a2e5b08279fdcf130",
+    "evaluator": "D:\\Fall26\\ai-discov-proj\\openevolve\\examples\\function_minimization\\evaluator.py",
+    "evaluator_sha256": "3d608dbd9ac80133671ed797d8fce2e841e96c3cbc75e0f423c7aad9d6edc600"
+  },
+  "openevolve": {
+    "root": "D:\\Fall26\\ai-discov-proj\\openevolve",
+    "commit": "6cfb4d8ed5594d41eb21d6c25c5718353028b37a",
+    "describe": "v0.4.1-16-g6cfb4d8",
+    "dirty_files": [],
+    "version": "0.4.1"
+  },
+  "study_repo": {
+    "commit": "dd897a02306672280f56c0af8b41b178ca64f4dd",
+    "describe": "dd897a0",
+    "dirty_files": [
+      "?? results/pilot/pilot_v2_budget5/"
+    ]
+  },
+  "ollama": {
+    "checked": true,
+    "reachable": true,
+    "found": true,
+    "name": "qwen3:8b",
+    "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "size": 5225388164,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "8.2B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 40960,
+      "embedding_length": 4096,
+      "runner": "ggml"
+    }
+  },
+  "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "command": [
+    "D:\\Fall26\\ai-discov-proj\\openevolve-study\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "D:\\Fall26\\ai-discov-proj\\openevolve\\openevolve-run.py",
+    "D:\\Fall26\\ai-discov-proj\\openevolve\\examples\\function_minimization\\initial_program.py",
+    "D:\\Fall26\\ai-discov-proj\\openevolve\\examples\\function_minimization\\evaluator.py",
+    "--config",
+    "D:\\Fall26\\ai-discov-proj\\openevolve-study\\results\\pilot\\pilot_v2_budget5\\one_island_seed42\\run_config.yaml",
+    "--iterations",
+    "5",
+    "--output",
+    "D:\\Fall26\\ai-discov-proj\\openevolve-study\\results\\pilot\\pilot_v2_budget5\\one_island_seed42"
+  ],
+  "started_utc": "2026-11-24T23:53:23.138704+00:00",
+  "finished_utc": "2026-11-25T00:04:15.795503+00:00",
+  "wall_time_s": 652.65,
+  "exit_code": 0
+}

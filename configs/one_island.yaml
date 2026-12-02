@@ -1,0 +1,48 @@
+# One-island condition. Keep identical to five_islands.yaml except num_islands.
+# Launch with scripts/run_study.py, which sets the seed and budget for each run.
+
+max_iterations: 100  # candidate attempts; the initial program is not counted
+checkpoint_interval: 10
+random_seed: 42      # replaced per run
+
+llm:
+  api_base: "http://localhost:11434/v1"
+  api_key: "ollama"  # Ollama ignores the key
+  models:
+    - name: "qwen3:8b"
+      weight: 1.0
+  temperature: 0.7
+  max_tokens: 8192
+  timeout: 600  # long qwen3 responses can take over 5 minutes
+  retries: 1    # a retry stays within the same attempt
+
+prompt:
+  template_dir: "../prompts"
+  system_message: "Make one small change inside search_algorithm only. Return only valid SEARCH/REPLACE block(s) in the exact format above. Do not include explanations, Markdown fences, or text outside the blocks. Each SEARCH section must exactly match the current source code. Follow the required OpenEvolve response format exactly. Return ONLY the requested edit; do not include markdown fences or explanations. Preserve Python indentation. Do not add indentation before top-level code. Check that the resulting program is syntactically valid Python. You are an expert programmer specializing in optimization algorithms. Your task is to improve a function minimization algorithm to find the global minimum of a complex function with many local minima. The function is f(x, y) = sin(x) * cos(y) + sin(x*y) + (x^2 + y^2)/20. Focus on improving the search_algorithm function to reliably find the global minimum, escaping local minima that might trap simple algorithms."
+
+database:
+  # Both sizes are totals across all islands, so capacity is equal in both conditions.
+  population_size: 50
+  archive_size: 20
+  num_islands: 1
+  elite_selection_ratio: 0.2
+  exploitation_ratio: 0.7
+  migration_interval: 5  # the default of 50 would never trigger within 100 attempts
+  migration_rate: 0.1
+  similarity_threshold: 0.99
+
+evaluator:
+  timeout: 60
+  cascade_thresholds: [1.3]
+  parallel_evaluations: 1  # Ollama answers one request at a time
+
+diff_based_evolution: true  # SEARCH/REPLACE edits; full rewrites hit the score ceiling
+max_code_length: 20000
+
+evolution_trace:
+  enabled: true
+  format: "jsonl"
+  include_code: false
+  include_prompts: true
+  include_failures: true
+  buffer_size: 1

@@ -1,0 +1,11 @@
+condition,seed,initial_score,attempts,budget_ok,best_score,attempts_to_threshold,invalid_fraction,tokens_total,wall_time_h,median_s_per_attempt,max_tokens_per_request,migrations
+one_island,1,1.4286,100,True,1.4995,6,0.07,682952,4.32,137.7,9456,0
+one_island,2,1.0266,100,True,1.4981,1,0.0,633398,3.75,128.9,8724,0
+one_island,3,1.4187,100,True,1.4936,8,0.01,574139,3.18,111.2,8128,0
+one_island,4,1.4274,100,True,1.4978,1,0.05,671435,3.77,108.5,9535,0
+one_island,5,1.1306,100,True,1.4996,4,0.02,658045,3.86,134.2,8971,0
+five_islands,1,1.4286,100,True,1.4975,15,0.03,572742,3.86,126.0,8190,4
+five_islands,2,1.0266,100,True,1.499,1,0.05,630470,5.16,155.5,10436,4
+five_islands,3,1.4187,100,True,1.4995,8,0.09,581858,4.47,128.4,9525,4
+five_islands,4,1.4274,100,True,1.4994,6,0.02,569129,3.63,108.6,8457,4
+five_islands,5,1.1306,100,True,1.499,15,0.11,563588,3.46,97.9,9139,4

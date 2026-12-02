@@ -1,0 +1,47 @@
+{
+  "run_dir": "results\\smoke\\openevolve_example_3islands_20261121",
+  "condition": null,
+  "phase": null,
+  "num_islands": 3,
+  "seed": 42,
+  "budget_requested": 1,
+  "attempts_logged": 1,
+  "budget_met_exactly": true,
+  "missing_iterations": [],
+  "valid_candidates": 1,
+  "invalid_no_program": 0,
+  "invalid_evaluation": 0,
+  "invalid_fraction": 0.0,
+  "initial_program_score": 1.2148,
+  "best_valid_score_generated": 1.4981,
+  "best_valid_iteration": 1,
+  "best_valid_score_incl_initial": 1.4981,
+  "tokens_total": 5186,
+  "tokens_prompt": 1350,
+  "tokens_completion": 3836,
+  "attempts_without_token_usage": 0,
+  "logged_total_tokens": null,
+  "elapsed_s_log": 585.0,
+  "wall_time_s_manifest": null,
+  "rejected_programs": 0,
+  "log": "results\\smoke\\openevolve_example_3islands_20261121\\logs\\openevolve_20261121_233529.log",
+  "attempts": [
+    {
+      "iteration": 1,
+      "outcome": "program",
+      "program_id": "3c87dacb-1811-4fe4-94b0-3956c839fd33",
+      "parent_id": "13803958-cf4a-4ce6-8842-5b9e0bf9420a",
+      "seconds": 582.25,
+      "tokens": 5186,
+      "prompt_tokens": 1350,
+      "completion_tokens": 3836,
+      "metrics": {
+        "runs_successfully": 1.0,
+        "value_score": 0.9997,
+        "distance_score": 0.9964,
+        "combined_score": 1.4981,
+        "reliability_score": 1.0
+      }
+    }
+  ]
+}
